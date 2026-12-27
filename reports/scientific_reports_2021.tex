@@ -1,29 +1,67 @@
-\input{pre}\newcommand{\contact}{I emailed the corresponding author, Giovanni Pezzulo, and co-author Caleb Kemere on 27 December 2026.}\title{Rodent trajectory paper (\emph{Scientific Reports}, 2021)\\\large The dot scatter in Figures 10c and 10d matches a random-number sequence}\begin{document}\maketitle
-\textbf{Paper.} F. Donnarumma et al., ``A framework to identify structured behavioral patterns within rodent spatial trajectories,'' \emph{Scientific Reports} 11, 468 (2021). \url{https://doi.org/10.1038/s41598-020-79744-7}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad SCIENTIFIC REPORTS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\begin{document}
+\topline{1 of 2}
+{\huge\bfseries A repeated pattern in the dot heights\\[3pt] of Figures 10c and 10d\par}
+\textbf{Analysis by Jack Vu}, Rice University
 
-\section*{Result}
-\textbf{The vertical scatter of all 480 dots in Figures 10c and 10d matches the output of MATLAB's random number generator.} Every dot height equals a daily centre plus a daily spread times a number from MATLAB's \texttt{randn} at its default seed, to within $1.5\times10^{-6}$ axis units. All eight days in a panel reuse the same 30 random numbers. The best match from 200 other random sequences reached a correlation of only 0.80, against more than 0.99999999 here, so coincidence does not explain it.
+F. Donnarumma et al., \textit{A framework to identify structured behavioral patterns within rodent spatial trajectories}, Scientific Reports 11, 468 (2021).
+\href{https://doi.org/10.1038/s41598-020-79744-7}{\textcolor{ink}{doi:10.1038/s41598-020-79744-7}}
 
-\textbf{This does not show that the paper's findings are wrong.} The dots may have been drawn that way for display, around real daily values. The published figure cannot settle that. The authors can.
+\head{What the comparison shows}
+The two panels plot coefficient sparsity against trial duration and maze complexity, respectively. In each panel, the 30 dots for each day follow the same vertical pattern across all eight days once their location and spread are adjusted. The pattern differs between panels.
 
-\section*{Method}
-I read all 480 dot positions directly from the published article PDF. The figure is vector graphics, so the positions are exact, not estimated from an image.
+Two sequences from a reconstruction of MATLAB's \texttt{randn} generator fit all 480 plotted heights to within $1.5\times10^{-6}$ coefficient sparsity units. The fit uses a separate offset and scale for each day in each panel. It does not predict the daily levels or the horizontal positions.
 
+\head{What remains open}
+\textbf{What does each dot represent?} One possibility is that the plotting procedure added variation around daily summaries for display. The published coordinates alone cannot establish how the authors made the plots or whether the variation entered any statistical analysis.
 
-MATLAB's generator was rewritten from the published algorithm and checked against MATLAB's known first outputs. Each of the 16 columns (8 days, 2 panels, 30 dots each) was then compared with every 30-draw window of the first 20,000 draws, with free offset and scale. The search was not told where in the sequence to look.
+This comparison gives no basis for concluding that the authors fabricated observations, that the underlying data are unreliable, or that the study's conclusions are wrong.
 
-\begin{center}\begin{tabular}{lrrr}\toprule Panel & Draws found (all 8 days) & Correlation & Best of 200 other seeds\\\midrule
-10c & 4041--4070 & $>0.99999999$ & 0.773\\ 10d & 3741--3770 & $>0.99999999$ & 0.799\\\bottomrule\end{tabular}\end{center}
+\medskip
 \includegraphics[width=\linewidth]{figures/rodent.pdf}
 
-\section*{What the generator does not explain}
-The match covers only the scatter around each day's centre. The centres themselves closely follow the paper's own daily averages in Figure 9b (correlation 0.999), though each sits 0.016 to 0.022 higher. That is consistent with the centres being based on the paper's results. I do not know the reason for the offset.
+{\small \textbf{Comparison by day.} Circles show heights extracted from the article. Crosses show heights calculated from the fitted sequences. The symbols overlap at this scale. The horizontal axis here groups dots by day. The original panels use trial duration and spatial complexity. Draw indices start at zero.\par}
+\vfill
+{\small\color{ink}\textbf{Author contact.} Giovanni Pezzulo and Caleb Kemere were contacted on 27 December 2026 about the figure.}
+\newpage
+\topline{2 of 2}
+{\huge\bfseries How the comparison was made\par}
+\head{Extracting the plotted values}
+The extraction script reads the centres of the vector markers on page 12 of the article PDF. It assigns days by the legend colours and uses gridlines to convert vertical coordinates to coefficient sparsity units. The coordinates have finite precision. The reported tolerance describes how closely the fitted values match those coordinates. It says nothing about the precision of experimental measurements.
 
-\section*{What the paper says}
-The caption calls each panel a ``scatter plot'' of coefficient sparsity. I found no statement in the article or its supplement of what each dot represents, or that the scatter was generated or added for display. The article does use 30 dictionaries (sets of movement patterns) for each day in Figure 9, and there are 30 dots per day here. It does not say whether the two are related.
+\head{Searching for a matching sequence}
+For each of the 16 groups, the script keeps the 30 markers in PDF drawing order. It compares their heights with every consecutive block of 30 values in the first 20,000 draws from the repository's reconstruction of MATLAB's \texttt{randn} sequence at seed 0. The implementation checks its first ten normal draws against rounded reference values. The match cannot identify the software used to prepare the original figure.
 
-The article's point about these panels is that days 4 and 8 stand out. It also bases that on Figures 9b, 10a and 10b, which I did not test.
+The script selects the block with the largest absolute Pearson correlation and fits $y_i=A+Bz_i$ by least squares. Here $y_i$ is a plotted height, $z_i$ is a sequence value, and $A$ and $B$ are the offset and scale fitted for that group. Each panel yielded the same block for all eight days.
 
-\section*{Limits}
-I tested these two panels only, not the rest of the paper. The Metascience Observatory flagged the figure before I looked at it. The dot positions, generator, search and controls were produced separately for this repository. I have not seen the authors' data or plotting code.
-\scope\end{document}
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Panel & Indices (zero-based) & Smallest $r$ across days & Largest control $|r|$\\
+\midrule
+10c & 4041--4070 & $>0.99999999$ & 0.773\\
+10d & 3741--3770 & $>0.99999999$ & 0.799\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Repeating the search for seeds 1 through 200 gave the control maxima above, rounded to three decimals. None produced a comparable fit. These controls do not give a probability that the pattern arose by chance.
+
+\head{How Figure 9b relates to the result}
+Across eight days, the fitted offsets for Figure 10c correlate closely with the daily values read from Figure 9b ($r=0.9993$). The offsets are approximately 0.016 to 0.022 units higher. The reason for that difference is unclear. Figure 9b served only as a comparison. The sequence search covered Figures 10c and 10d alone.
+
+The paper also draws on Figures 9b, 10a and 10b to discuss how days 4 and 8 differ from the other days. Figure 9 describes 30 dictionaries of movement patterns. Figure 10 has 30 dots per day in each scatter plot. I found no explicit statement in the article or supplement linking each dot to one dictionary or explaining how the scatter was drawn.
+
+\head{Sources and scope}
+The Metascience Observatory previously flagged the figure. This check used the published PDF. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+
+{\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code, extracted coordinates and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}
