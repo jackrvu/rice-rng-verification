@@ -1,15 +1,15 @@
-\input{pre}\title{Copper oxide shot-noise paper (\emph{Nature}, 2019)\\\large Conclusion: 1,920 resistance values are random-generator output}\begin{document}\maketitle
+\input{pre}\newcommand{\contact}{I wrote to two corresponding authors on 27 December 2026 and had no reply when this version was written. Any explanation will be added here.}\title{Copper oxide shot-noise paper (\emph{Nature}, 2019)\\\large 1,920 resistance values match a random-number sequence}\begin{document}\maketitle
 \textbf{Paper.} P. Zhou et al., ``Electron pairing in the pseudogap state revealed by shot noise in copper oxide junctions,'' \emph{Nature} 572, 493--496 (2019). \url{https://doi.org/10.1038/s41586-019-1486-7}
 
-\section*{Conclusion}
-\textbf{In the source data for Extended Data Figure 2a, all 1,920 resistance values below 37~K are output of MATLAB's random number generator, not measurements.} Each equals $0.05+0.05z$, where $z$ is the next number from MATLAB's \texttt{randn} at its default seed. All 1,920 agree to all 8 decimal places in the file. They are consecutive, in order, with none missing.
+\section*{Result}
+\textbf{In the source data for Extended Data Figure 2a, all 1,920 resistance values below 37~K match the output of MATLAB's random number generator.} Each equals $0.05+0.05z$, where $z$ is the next number from MATLAB's \texttt{randn} at its default seed. All 1,920 agree to all 8 decimal places in the file. They are consecutive, in order, with none missing.
 
-\textbf{The temperatures beside them are copied.} All 1,920 equal temperatures from the near-300~K end of the same column minus exactly 263~K. The first 960 copy the start of the column and the last 960 copy its end.
+\textbf{The temperatures beside them match other rows.} All 1,920 equal temperatures from the near-300~K end of the same column minus exactly 263~K. The first 960 match the start of the column, in order, and the last 960 match its end.
 
-These rows are the file's only data below 37~K.
+These are the only rows below 37~K in the two columns tested.
 
 \section*{Method}
-I tested the journal's own source data file, \texttt{41586\_2019\_1486\_MOESM4\_ESM.xlsx}. I wrote MATLAB's generator from the published algorithm and checked it against MATLAB's known first outputs.
+I tested the journal's own source data file, \texttt{41586\_2019\_1486\_MOESM4\_ESM.xlsx}. MATLAB's generator was rewritten from the published algorithm and checked against MATLAB's known first outputs.
 
 The whole resistance column (17,713 values) was split into blocks of 30. Each block was compared with every 30-draw window of the first 20,000 draws, with free offset and scale. The search was not given any row, position or constant. It found 63 matching blocks, all in one stretch and all at the same alignment. I then found the exact edges of that stretch.
 
@@ -23,5 +23,5 @@ Best correlation, 200 other seeds & 0.81 (against 1.00 here)\\\bottomrule\end{ta
 \emph{Left:} the full sweep, with the matching rows in red. \emph{Right:} the first 60 matching rows.
 
 \section*{Limits}
-I tested the resistance--temperature data for this one supporting figure. I did not test the shot-noise data behind the paper's main claims, so this report says nothing about whether those claims hold. The rest of the resistance column, 37~K and above, showed no match. Blacklight (\url{https://blacklight.science}) first flagged this figure. The senior author has since posted a public statement about the paper's data: \url{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}.
+I tested the resistance--temperature data for this one supporting figure. I did not test the shot-noise data behind the paper's main claims, so this report says nothing about whether those claims hold. The rest of the resistance column, 37~K and above, showed no match. Blacklight (\url{https://blacklight.science}) flagged this figure before I looked at it. The senior author has since posted a public statement about the paper's data: \url{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}.
 \scope\end{document}

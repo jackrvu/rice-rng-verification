@@ -1,16 +1,18 @@
 # rice-rng-verification
 
-Do published figures contain numbers from a random number generator? These are reproducible checks of papers with Rice University authors. Each report states only what the code here shows.
+Do numbers in published figures match the output of a random number generator? These are reproducible checks of three papers with Rice University authors.
 
-| Paper | Conclusion | Report |
+**A match is not a finding of fabrication, misconduct or intent.** It does not show who produced the numbers, how or why, or that a paper's findings are wrong. There may be explanations the published files do not show.
+
+| Paper | Result | Report |
 |---|---|---|
-| Zhou et al., *Nature* 2019, Ext. Data Fig. 2a | **All 1,920** resistance values below 37 K are MATLAB `randn` output, equal to all 8 decimals. Their temperatures are copied from the 300 K end of the same column, minus 263 K. | [PDF](reports/nature_2019.pdf) |
-| Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | At least **1,044 of 1,405** plotted values are rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. | [PDF](reports/neural_development_2024.pdf) |
-| Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The scatter of **all 480** dots is MATLAB `randn` output. All eight days reuse the same 30 random numbers. The daily centres are not random: they track the averages in the paper's Fig. 9b. | [PDF](reports/scientific_reports_2021.pdf) |
+| Zhou et al., *Nature* 2019, Ext. Data Fig. 2a | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. | [PDF](reports/nature_2019.pdf) |
+| Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. | [PDF](reports/neural_development_2024.pdf) |
+| Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The vertical scatter of **all 480** dots matches MATLAB `randn` output, with the same 30 numbers on all eight days of a panel. The match does not cover the daily centres, which track the averages in the paper's Fig. 9b. The scatter may have been added for display. | [PDF](reports/scientific_reports_2021.pdf) |
 
-**Scope.** This shows where numbers came from, not who generated them or why. The authors have not been contacted.
+**Authors.** I wrote to corresponding authors of all three papers on 27 December 2026. The rodent paper's author is checking with his co-authors. Any explanation will be added here.
 
-**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) first flagged the *Nature* figure and the [Metascience Observatory](https://metascienceobservatory.org) the other two; the ten runs in the Hydra recipe test are the Observatory's. The extraction, generator, searches and controls were written for this repo with AI assistance (Claude).
+**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) flagged the *Nature* figure and the [Metascience Observatory](https://metascienceobservatory.org) the other two, before these checks; the ten runs in the Hydra recipe test are the Observatory's. The extraction, generator, searches, controls and reports were produced for this repo with AI assistance (Claude).
 
 **Corrections.** If something here is wrong, please open an issue.
 
