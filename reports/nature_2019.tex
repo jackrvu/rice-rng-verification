@@ -18,10 +18,10 @@ P. Zhou et al., \textit{Electron pairing in the pseudogap state revealed by shot
 \head{What the comparison shows}
 The source data list resistance against temperature. All 1,920 resistance values below 37~K equal $0.05+0.05z$ to all 8 decimal places, where $z$ is the next value in a reconstruction of MATLAB's \texttt{randn} sequence. The values are consecutive and in order, with none missing.
 
-The 1,920 temperatures beside them equal temperatures from the near-300~K end of the same column minus 263~K.
+The 1,920 temperatures beside them equal temperatures from the near-300~K end of the same column minus 263~K. Together these rows make up the whole near-zero-resistance part of the curve below 37~K.
 
 \head{What remains open}
-\textbf{How did these values enter the file?} The file alone cannot show who produced them, how or why. Douglas Natelson, the senior author, has posted a \href{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}{\textcolor{ink}{public statement}} about the paper's data.
+\textbf{How did these values enter the file?} The file alone cannot show who produced them, how or why. The senior author, Douglas Natelson, addressed the figure in a \href{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}{\textcolor{ink}{public statement}} on 18 December 2026. It says the panel was improperly generated and substituted by one author without the coauthors' knowledge. It also says the original data were recovered and the sample was remeasured.
 
 This comparison covers one supporting figure. It does not test the shot-noise data behind the paper's main claims, and says nothing about whether those claims hold.
 
@@ -44,8 +44,14 @@ The whole resistance column was split into blocks of 30. Each block was compared
 Spreadsheet rows & 7899--9818\\ Values & 1,920\\ Sequence indices (zero-based) & 12594--14513\\ Agreement & 8 decimals, every value\\ Largest control $|r|$, 200 other seeds & 0.81\\\bottomrule\end{tabular*}\end{center}
 The rest of the resistance column, 37~K and above, showed no match. The match cannot identify the software used to prepare the file.
 
+\head{Where the match begins}
+In the file, resistance falls from about 79~ohms at 49~K to within 0.3~ohm of zero by 37.5~K. The rows covering that drop did not match. The matching rows begin just below 37~K, after the drop is complete. The match therefore concerns the near-zero tail of the curve, not the drop itself.
+
 \head{Comparing the temperatures}
 After adding 263~K, the first 960 temperatures match the start of the column in order, and the last 960 match its end.
+
+\head{Later updates and my assessment}
+The statement first said that the known issues did not affect the paper's conclusions. An update on 19 December reported new concerns about archived noise data. An update on 21 December confirmed additional issues with the paper's data, without saying which data. The paper's main evidence is its shot-noise measurements. In my view, readers should treat that evidence with caution until the authors' review is complete. This is my opinion, based on the public statement. My comparison did not test those measurements.
 
 \head{Sources and scope}
 Blacklight previously flagged the figure. This check used the published source data file. The analysis did not examine the authors' original measurements or processing code. AI tools assisted with the code, checks and drafting.
