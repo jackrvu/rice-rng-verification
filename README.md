@@ -1,1 +1,33 @@
 # rice-rng-verification
+
+Do published figures contain numbers from a random number generator? These are reproducible checks of papers with Rice University authors. Each report states only what the code here shows.
+
+| Paper | Conclusion | Report |
+|---|---|---|
+| Zhou et al., *Nature* 2019, Ext. Data Fig. 2a | **All 1,920** resistance values below 37 K are MATLAB `randn` output, equal to all 8 decimals. Their temperatures are copied from the 300 K end of the same column, minus 263 K. | [PDF](reports/nature_2019.pdf) |
+| Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | At least **1,044 of 1,405** plotted values are rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. | [PDF](reports/neural_development_2024.pdf) |
+| Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The scatter of **all 480** dots is MATLAB `randn` output. All eight days reuse the same 30 random numbers. The daily centres are not random: they track the averages in the paper's Fig. 9b. | [PDF](reports/scientific_reports_2021.pdf) |
+
+**Scope.** This shows where numbers came from, not who generated them or why. The authors have not been contacted.
+
+**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) first flagged the *Nature* figure and the [Metascience Observatory](https://metascienceobservatory.org) the other two; the ten runs in the Hydra recipe test are the Observatory's. The extraction, generator, searches and controls were written for this repo with AI assistance (Claude).
+
+**Corrections.** If something here is wrong, please open an issue.
+
+## Run
+
+```
+pip install -r requirements.txt
+cd code
+python matlab_rng.py        # generator self-test
+python extract_dots.py 13064_2024_194_MOESM4_ESM.pdf RODENT_ARTICLE.pdf   # optional: rebuilds data/
+python verify_rodent.py
+python verify_hydra.py
+python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
+```
+
+| File (not redistributed here) | From | SHA-256 |
+|---|---|---|
+| `41586_2019_1486_MOESM4_ESM.xlsx` | [Nature article](https://doi.org/10.1038/s41586-019-1486-7) | `2305a6c60b5b18874aeb3af4c0ae698df286268ddaa25b5fb99eea16362e9160` |
+| `13064_2024_194_MOESM4_ESM.pdf` | [Neural Development article](https://doi.org/10.1186/s13064-024-00194-2) | `896e8bac52183de586e857d2c616614b35e1c436c7d18ec6c8d3fa08538dc297` |
+| Article PDF | [Scientific Reports article](https://doi.org/10.1038/s41598-020-79744-7) | `88351a4b6318b1be3eaea68df18d308fad14670a288dc67566cafaabeeae822f` |

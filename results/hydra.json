@@ -1,0 +1,200 @@
+{
+ "blind": {
+  "Pre-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 307,
+   "windows": 116,
+   "dots_covered": 165,
+   "examples": [
+    {
+     "dot": 101,
+     "draw": 2,
+     "scale": 0.3200030259261437,
+     "offset": 6.551528690112995e-07
+    },
+    {
+     "dot": 102,
+     "draw": 3,
+     "scale": 0.3200076855803496,
+     "offset": -3.2149773716017016e-06
+    },
+    {
+     "dot": 103,
+     "draw": 4,
+     "scale": 0.3200034447177705,
+     "offset": -2.105120529422022e-06
+    }
+   ]
+  },
+  "Initial-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 149,
+   "windows": 0,
+   "dots_covered": 0,
+   "examples": []
+  },
+  "Initial-ec5 | tdTomato(-) vs. tdTomato(+)": {
+   "dots": 177,
+   "windows": 11,
+   "dots_covered": 32,
+   "examples": [
+    {
+     "dot": 64,
+     "draw": 1179,
+     "scale": 0.24998728657419703,
+     "offset": 8.285894859086373e-06
+    },
+    {
+     "dot": 65,
+     "draw": 1180,
+     "scale": 0.2499897068175152,
+     "offset": 7.326263387688603e-06
+    },
+    {
+     "dot": 66,
+     "draw": 1181,
+     "scale": 0.24998617829178543,
+     "offset": 1.0113649927478985e-05
+    }
+   ]
+  },
+  "Initial-ec5 | tdTomato(+) vs. tdTomato(+)": {
+   "dots": 50,
+   "windows": 13,
+   "dots_covered": 20,
+   "examples": [
+    {
+     "dot": 4,
+     "draw": 2202,
+     "scale": 0.2999959098757794,
+     "offset": 0.10000550766163196
+    },
+    {
+     "dot": 5,
+     "draw": 2203,
+     "scale": 0.2999968863823476,
+     "offset": 0.10000412481073381
+    },
+    {
+     "dot": 6,
+     "draw": 2204,
+     "scale": 0.30000042088239864,
+     "offset": 0.10000401353782348
+    }
+   ]
+  },
+  "Post-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 233,
+   "windows": 3,
+   "dots_covered": 17,
+   "examples": [
+    {
+     "dot": 104,
+     "draw": 1760,
+     "scale": 0.09000196265457211,
+     "offset": 0.5999986575165936
+    },
+    {
+     "dot": 138,
+     "draw": 1872,
+     "scale": 0.08999120851904209,
+     "offset": 0.600006086948487
+    },
+    {
+     "dot": 139,
+     "draw": 1873,
+     "scale": 0.08999251687761282,
+     "offset": 0.6000048539284749
+    }
+   ]
+  },
+  "Post-ec5 | tdTomato(-) vs. tdTomato(+)": {
+   "dots": 361,
+   "windows": 9,
+   "dots_covered": 23,
+   "examples": [
+    {
+     "dot": 140,
+     "draw": 1796,
+     "scale": 0.0900055231917438,
+     "offset": 0.5999992034231945
+    },
+    {
+     "dot": 141,
+     "draw": 1797,
+     "scale": 0.09000544842881925,
+     "offset": 0.5999988227966854
+    },
+    {
+     "dot": 142,
+     "draw": 1798,
+     "scale": 0.09000746422205831,
+     "offset": 0.5999982817453802
+    }
+   ]
+  },
+  "Post-ec5 | tdTomato(+) vs. tdTomato(+)": {
+   "dots": 128,
+   "windows": 20,
+   "dots_covered": 55,
+   "examples": [
+    {
+     "dot": 4,
+     "draw": 2302,
+     "scale": 0.249999684882038,
+     "offset": 0.500000195610256
+    },
+    {
+     "dot": 20,
+     "draw": 2318,
+     "scale": 0.24999915964789626,
+     "offset": 0.500001288584015
+    },
+    {
+     "dot": 21,
+     "draw": 2319,
+     "scale": 0.24999931371104428,
+     "offset": 0.5000018161186233
+    }
+   ]
+  }
+ },
+ "recipe": {
+  "Pre-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 307,
+   "paired": 184
+  },
+  "Initial-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 149,
+   "paired": 100
+  },
+  "Initial-ec5 | tdTomato(-) vs. tdTomato(+)": {
+   "dots": 177,
+   "paired": 112
+  },
+  "Initial-ec5 | tdTomato(+) vs. tdTomato(+)": {
+   "dots": 50,
+   "paired": 45
+  },
+  "Post-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 233,
+   "paired": 189
+  },
+  "Post-ec5 | tdTomato(-) vs. tdTomato(+)": {
+   "dots": 361,
+   "paired": 311
+  },
+  "Post-ec5 | tdTomato(+) vs. tdTomato(+)": {
+   "dots": 128,
+   "paired": 103
+  }
+ },
+ "blind_other_seeds_total_windows": {
+  "max": 0,
+  "total": 0
+ },
+ "recipe_total": 1044,
+ "dots": 1405,
+ "recipe_other_seeds": {
+  "mean": 21.515,
+  "max": 33
+ }
+}

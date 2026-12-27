@@ -1,0 +1,26 @@
+\input{pre}\title{Hydra regeneration paper (\emph{Neural Development}, 2024)\\\large Conclusion: most plotted values are random-generator output}\begin{document}\maketitle
+\textbf{Paper.} A. Escobar et al., ``Terminal differentiation precedes functional circuit integration in the peduncle neurons in regenerating \emph{Hydra vulgaris},'' \emph{Neural Development} 19, 18 (2024). \url{https://doi.org/10.1186/s13064-024-00194-2}
+
+\section*{Conclusion}
+\textbf{At least 1,044 of the 1,405 values plotted in Supplemental Figure 3 are rescaled output of MATLAB's random number generator.} They follow the sequence MATLAB's \texttt{rand} produces in a fresh session, in order, multiplied and shifted by round constants. The same test on 200 other random sequences reproduces 21.5 values on average and never more than 33, so coincidence does not explain it. I found no generator match for the other 361 values.
+
+\section*{Method}
+I read all 1,405 dot positions directly from the journal's own figure file (Additional file 4,\\ \texttt{13064\_2024\_194\_MOESM4\_ESM.pdf}). It is vector graphics, so the positions are exact, not estimated from an image.
+
+
+I wrote MATLAB's generator from the published algorithm and checked it against MATLAB's known first outputs.
+
+\textbf{Blind test.} Every run of 8 consecutive dots was compared with every 8-draw window of the first 10,000 draws, with free offset and scale. The search was not given the claimed positions. It found matches in six of the seven boxes, with round constants such as $0.32u$, $0.1+0.3u$ and $0.5+0.25u$. The same search on 200 other seeds found none. The seventh box interleaves its draws with a neighbouring box too closely, so this test cannot see it.
+
+\textbf{Recipe test.} I then took the ten scale-and-range runs published by the Metascience Observatory, which first flagged this figure, and paired dots to draws with my own code, in order, within $1.5\times10^{-5}$.
+
+\begin{center}\begin{tabular}{lrr}\toprule Box & Dots & Reproduced\\\midrule
+Pre-ec5, $-/-$ & 307 & 184\\ Initial-ec5, $-/-$ & 149 & 100\\ Initial-ec5, $-/+$ & 177 & 112\\ Initial-ec5, $+/+$ & 50 & 45\\ Post-ec5, $-/-$ & 233 & 189\\ Post-ec5, $-/+$ & 361 & 311\\ Post-ec5, $+/+$ & 128 & 103\\\midrule Total & 1,405 & 1,044\\\midrule 200 other seeds, mean (max) & 1,405 & 21.5 (33)\\\bottomrule\end{tabular}\end{center}
+\includegraphics[width=\linewidth]{figures/hydra.pdf}
+
+\section*{What the paper says}
+The caption calls the figure a ``correlation coefficient comparison,'' and the Methods describe Pearson correlations between neurons. I found no statement in the article that any plotted value was simulated.
+
+\section*{Limits}
+I tested this figure only, not the rest of the paper. The Metascience Observatory first flagged it, and the ten runs used in the recipe test are theirs. The dot positions, generator, both searches and controls are mine.
+\scope\end{document}

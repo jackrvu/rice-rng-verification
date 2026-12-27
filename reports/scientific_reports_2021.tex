@@ -1,0 +1,25 @@
+\input{pre}\title{Rodent trajectory paper (\emph{Scientific Reports}, 2021)\\\large Conclusion: the plotted scatter is random-generator output}\begin{document}\maketitle
+\textbf{Paper.} F. Donnarumma et al., ``A framework to identify structured behavioral patterns within rodent spatial trajectories,'' \emph{Scientific Reports} 11, 468 (2021). \url{https://doi.org/10.1038/s41598-020-79744-7}
+
+\section*{Conclusion}
+\textbf{The scatter of all 480 dots in Figures 10c and 10d is output of MATLAB's random number generator.} Every dot height equals a daily centre plus a daily spread times a number from MATLAB's \texttt{randn} at its default seed, to within $1.5\times10^{-6}$ axis units. All eight days in a panel reuse the same 30 random numbers. The best match from 200 other random sequences reached a correlation of only 0.80, against more than 0.99999999 here, so coincidence does not explain it.
+
+\section*{Method}
+I read all 480 dot positions directly from the published article PDF. The figure is vector graphics, so the positions are exact, not estimated from an image.
+
+
+I wrote MATLAB's generator from the published algorithm and checked it against MATLAB's known first outputs. Each of the 16 columns (8 days, 2 panels, 30 dots each) was then compared with every 30-draw window of the first 20,000 draws, with free offset and scale. The search was not given the claimed positions.
+
+\begin{center}\begin{tabular}{lrrr}\toprule Panel & Draws found (all 8 days) & Correlation & Best of 200 other seeds\\\midrule
+10c & 4041--4070 & $>0.99999999$ & 0.773\\ 10d & 3741--3770 & $>0.99999999$ & 0.799\\\bottomrule\end{tabular}\end{center}
+\includegraphics[width=\linewidth]{figures/rodent.pdf}
+
+\section*{What is not random}
+The daily centres are not explained by the generator. They closely follow the paper's own daily averages in Figure 9b (correlation 0.999), though each sits 0.016 to 0.022 higher. So the day-to-day pattern appears to come from the paper's results, while the scatter around it was generated.
+
+\section*{What the paper says}
+The caption calls each panel a ``scatter plot'' of coefficient sparsity. I found no statement in the article that the dots were generated. I did not check its supplement.
+
+\section*{Limits}
+I tested these two panels only, not the rest of the paper. The Metascience Observatory first flagged the figure. The dot positions, generator, search and controls are mine.
+\scope\end{document}

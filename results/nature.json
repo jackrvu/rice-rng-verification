@@ -1,0 +1,14 @@
+{
+ "sha256": "2305a6c60b5b18874aeb3af4c0ae698df286268ddaa25b5fb99eea16362e9160",
+ "rows_total": 17713,
+ "first_row": 7899,
+ "last_row": 9818,
+ "n": 1920,
+ "first_draw": 12594,
+ "last_draw": 14513,
+ "below_37K": 1920,
+ "temps_shifted": 1920,
+ "temps_from_start": 960,
+ "temps_from_end": 960,
+ "best_r_other_seeds": 0.8101268064814786
+}
