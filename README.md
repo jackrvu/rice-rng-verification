@@ -10,7 +10,7 @@ Do numbers in published figures match the output of a random number generator? T
 | Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. | [PDF](reports/neural_development_2024.pdf) |
 | Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The vertical scatter of **all 480** dots matches MATLAB `randn` output, with the same 30 numbers on all eight days of a panel. The match does not cover the daily centres, which track the averages in the paper's Fig. 9b. The scatter may have been added for display. | [PDF](reports/scientific_reports_2021.pdf) |
 
-**Authors.** I wrote to corresponding authors of all three papers on 27 December 2026. The rodent paper's author is checking with his co-authors. Any explanation will be added here.
+**Authors.** I emailed corresponding authors of all three papers on 27 December 2026.
 
 **Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) flagged the *Nature* figure and the [Metascience Observatory](https://metascienceobservatory.org) the other two, before these checks; the ten runs in the Hydra recipe test are the Observatory's. The extraction, generator, searches, controls and reports were produced for this repo with AI assistance (Claude).
 
