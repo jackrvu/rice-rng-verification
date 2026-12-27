@@ -1,27 +1,54 @@
-\input{pre}\newcommand{\contact}{I emailed corresponding authors Douglas Natelson and Ivan Bo\v{z}ovi\'c on 27 December 2026.}\title{Copper oxide shot-noise paper (\emph{Nature}, 2019)\\\large 1,920 resistance values match a random-number sequence}\begin{document}\maketitle
-\textbf{Paper.} P. Zhou et al., ``Electron pairing in the pseudogap state revealed by shot noise in copper oxide junctions,'' \emph{Nature} 572, 493--496 (2019). \url{https://doi.org/10.1038/s41586-019-1486-7}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad NATURE \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\begin{document}
+\topline{1 of 2}
+{\huge\bfseries A number sequence in the source data\\[3pt] for Extended Data Figure 2a\par}
+\textbf{Analysis by Jack Vu}, Rice University
 
-\section*{Result}
-\textbf{In the source data for Extended Data Figure 2a, all 1,920 resistance values below 37~K match the output of MATLAB's random number generator.} Each equals $0.05+0.05z$, where $z$ is the next number from MATLAB's \texttt{randn} at its default seed. All 1,920 agree to all 8 decimal places in the file. They are consecutive, in order, with none missing.
+P. Zhou et al., \textit{Electron pairing in the pseudogap state revealed by shot noise in copper oxide junctions}, Nature 572, 493--496 (2019). \href{https://doi.org/10.1038/s41586-019-1486-7}{\textcolor{ink}{doi:10.1038/s41586-019-1486-7}}
 
-\textbf{The temperatures beside them match other rows.} All 1,920 equal temperatures from the near-300~K end of the same column minus exactly 263~K. The first 960 match the start of the column, in order, and the last 960 match its end.
+\head{What the comparison shows}
+The source data list resistance against temperature. All 1,920 resistance values below 37~K equal $0.05+0.05z$ to all 8 decimal places, where $z$ is the next value in a reconstruction of MATLAB's \texttt{randn} sequence. The values are consecutive and in order, with none missing.
 
-These are the only rows below 37~K in the two columns tested.
+The 1,920 temperatures beside them equal temperatures from the near-300~K end of the same column minus 263~K.
 
-\section*{Method}
-I tested the journal's own source data file, \texttt{41586\_2019\_1486\_MOESM4\_ESM.xlsx}. MATLAB's generator was rewritten from the published algorithm and checked against MATLAB's known first outputs.
+\head{What remains open}
+\textbf{How did these values enter the file?} The file alone cannot show who produced them, how or why. Douglas Natelson, the senior author, has posted a \href{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}{\textcolor{ink}{public statement}} about the paper's data.
 
-The whole resistance column (17,713 values) was split into blocks of 30. Each block was compared with every 30-draw window of the first 20,000 draws, with free offset and scale. The search was not given any row, position or constant. It found 63 matching blocks, all in one stretch and all at the same alignment. I then found the exact edges of that stretch.
+This comparison covers one supporting figure. It does not test the shot-noise data behind the paper's main claims, and says nothing about whether those claims hold.
 
-\begin{center}\begin{tabular}{ll}\toprule
-Spreadsheet rows (Sheet1) & 7899--9818\\
-Values & 1,920\\
-Generator draws, counting from 0 & 12594--14513\\
-Agreement & all 8 decimals, every value\\
-Best correlation, 200 other seeds & 0.81 (against 1.00 here)\\\bottomrule\end{tabular}\end{center}
+\medskip
 \includegraphics[width=\linewidth]{figures/nature.pdf}
-\emph{Left:} the full sweep, with the matching rows in red. \emph{Right:} the first 60 matching rows.
 
-\section*{Limits}
-I tested the resistance--temperature data for this one supporting figure. I did not test the shot-noise data behind the paper's main claims, so this report says nothing about whether those claims hold. The rest of the resistance column, 37~K and above, showed no match. Blacklight (\url{https://blacklight.science}) flagged this figure before I looked at it. The senior author has since posted a public statement about the paper's data: \url{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}.
-\scope\end{document}
+{\small \textbf{Resistance against temperature.} Left: the full sweep, with matching rows in red. Right: the first 60 matching rows. Circles show the source data. Crosses show values calculated from the sequence.\par}
+\vfill
+{\small\color{ink}\textbf{Author contact.} Douglas Natelson and Ivan Bo\v{z}ovi\'c were contacted on 27 December 2026 about the figure.}
+\newpage
+\topline{2 of 2}
+{\huge\bfseries How the comparison was made\par}
+
+\head{Reading the source data}
+The script reads the first two columns of Sheet1 in the journal's file, \texttt{41586\_2019\_1486\_MOESM4\_ESM.xlsx}. The resistance column holds 17,713 values. The matching rows are the only rows below 37~K in those two columns.
+
+\head{Searching for a matching sequence}
+The whole resistance column was split into blocks of 30. Each block was compared with every 30-value window of the first 20,000 draws at seed 0, with free offset and scale. The search was not given any row, position or constant. It found 63 matching blocks, all in one stretch and at the same alignment. A second step found the exact edges of that stretch.
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}\toprule
+Spreadsheet rows & 7899--9818\\ Values & 1,920\\ Sequence indices (zero-based) & 12594--14513\\ Agreement & 8 decimals, every value\\ Largest control $|r|$, 200 other seeds & 0.81\\\bottomrule\end{tabular*}\end{center}
+The rest of the resistance column, 37~K and above, showed no match. The match cannot identify the software used to prepare the file.
+
+\head{Comparing the temperatures}
+After adding 263~K, the first 960 temperatures match the start of the column in order, and the last 960 match its end.
+
+\head{Sources and scope}
+Blacklight previously flagged the figure. This check used the published source data file. The analysis did not examine the authors' original measurements or processing code. AI tools assisted with the code, checks and drafting.
+
+{\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}
