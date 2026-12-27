@@ -1,9 +1,10 @@
-"""Escobar et al. 2024, Supplemental Fig. 3: two tests against MATLAB rand.
+"""Escobar et al. 2024, Supplemental Fig. 3: two tests against MATLAB rand, and a check of the averages.
 
 A. Blind: every 8 consecutive dots of a box vs every 8-draw window of 10,000 draws, offset and
    scale free. Not told any claimed position or constant. Repeated for 200 other seeds.
 B. Claimed recipe: the ten published (scale, draw-range) runs, but dot-to-draw pairing is redone
    here as the longest in-order alignment. The same recipe is scored on 200 other seeds.
+C. Averages: mean of every plotted dot in each period vs the mean printed in the article's Results.
 """
 import bisect, csv, json, pathlib
 import numpy as np
@@ -74,4 +75,11 @@ ct = [tot(u) for u in others]
 out["recipe_total"], out["dots"] = tot(u0), sum(map(len, box.values()))
 out["recipe_other_seeds"] = dict(mean=float(np.mean(ct)), max=max(ct))
 print(f"B total {out['recipe_total']} of {out['dots']}; 200 other seeds: mean {np.mean(ct):.1f}, max {max(ct)}")
+REPORTED = {"Pre-ec5": .194, "Initial-ec5": .249, "Post-ec5": .625}   # Results section, "CC = ..."
+out["averages"] = {}
+for t, m in REPORTED.items():
+    v = np.concatenate([y for k, y in box.items() if k.startswith(t)])
+    out["averages"][t] = dict(dots=len(v), mean=float(v.mean()), sem_over_dots=float(v.std(ddof=1) / len(v) ** .5),
+                              reported_mean=m, equal_at_3_decimals=bool(round(float(v.mean()), 3) == m))
+    print("C", t, out["averages"][t])
 json.dump(out, open(root / "results/hydra.json", "w"), indent=1)

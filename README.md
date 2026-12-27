@@ -9,7 +9,7 @@ Do numbers in published figures match the output of a random number generator? T
 | Paper | Result | Report |
 |---|---|---|
 | Zhou et al., *Nature* 2019, Ext. Data Fig. 2a | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. | [PDF](reports/nature_2019.pdf) |
-| Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. | [PDF](reports/neural_development_2024.pdf) |
+| Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. The averages of all the dots at the three time points equal the averages the article reports, to three decimals. | [PDF](reports/neural_development_2024.pdf) |
 | Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | In each panel, one 30-number sequence fits the vertical positions of the dots across all eight days after a separate shift and scaling for each day. The two sequences come from a reconstruction of MATLAB’s `randn`. The figure alone cannot establish what the dots represent or whether the scatter was added for display. | [PDF](reports/scientific_reports_2021.pdf) |
 
 **Authors.** I emailed corresponding authors of all three papers on 27 December 2026.

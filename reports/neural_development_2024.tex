@@ -20,13 +20,14 @@ The figure plots 1,405 correlation coefficients in seven boxes. Of these, 1,044 
 
 The same test on 200 other sequences matched 21.5 values on average and 33 at most. A few of the 1,044 matches may therefore be coincidental. No match was found for the other 361 values.
 
+\textbf{The averages in the paper's text equal the averages of these dots.} The Results section reports mean correlations of 0.194, 0.249 and 0.625 for the three time points. The mean of every plotted dot in each period, including the matching ones, gives the same three numbers at three decimal places.
+
 \head{What remains open}
-\textbf{How were the plotted values produced?} The article describes Pearson correlations between neurons. I found no statement in it that any plotted value was simulated. The published file cannot show how the authors made the plot, or whether these values entered any other analysis.
+\textbf{How were the plotted values produced?} The article describes Pearson correlations between neurons. I found no statement in it that any plotted value was simulated. The published file cannot show how the plot was made. The averages link the plotted values to numbers the paper reports. They do not show whether the averages were calculated from these values, or the values were made to fit averages found another way.
 
-This comparison alone does not establish that the authors fabricated observations, that the underlying recordings are unreliable, or that the study's conclusions are wrong.
+This comparison alone does not establish that the authors fabricated observations, that the underlying recordings are unreliable, or that the study's conclusions are wrong. The original recordings could settle it.
 
-\medskip
-\includegraphics[width=\linewidth]{figures/hydra.pdf}
+\begin{center}\includegraphics[width=.86\linewidth]{figures/hydra.pdf}\end{center}
 
 {\small \textbf{Part of the first box.} Circles show heights extracted from the figure. Crosses show heights calculated from the sequence. A circle without a cross on it is a value that did not match.\par}
 \vfill
@@ -47,8 +48,13 @@ The Metascience Observatory had published ten scale-and-range settings for this 
 Pre-ec5, $-/-$ & 307 & 184\\ Initial-ec5, $-/-$ & 149 & 100\\ Initial-ec5, $-/+$ & 177 & 112\\ Initial-ec5, $+/+$ & 50 & 45\\ Post-ec5, $-/-$ & 233 & 189\\ Post-ec5, $-/+$ & 361 & 311\\ Post-ec5, $+/+$ & 128 & 103\\\midrule Total & 1,405 & 1,044\\\bottomrule\end{tabular*}\end{center}
 The match cannot identify the software used to prepare the original figure.
 
+\head{Comparing the averages}
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule Time point & Dots & Matched & Mean of all dots & Mean in the paper\\\midrule
+Pre-ec5 & 307 & 184 & 0.193957 & 0.194\\ Initial-ec5 & 376 & 257 & 0.249085 & 0.249\\ Post-ec5 & 722 & 603 & 0.625294 & 0.625\\\bottomrule\end{tabular*}\end{center}
+The standard errors do not agree. The paper gives 0.07, 0.07 and 0.04. Treating each dot as one observation gives 0.007, 0.007 and 0.004. The paper may have calculated them differently, for example by animal.
+
 \head{Sources and scope}
-The Metascience Observatory previously flagged the figure, and the ten settings are theirs. This check covered Supplemental Figure 3 only. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+The Metascience Observatory previously flagged the figure, and the ten settings are theirs. This check covered Supplemental Figure 3 and the three averages only. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
 
 {\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
 \end{document}

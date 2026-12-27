@@ -196,5 +196,28 @@
  "recipe_other_seeds": {
   "mean": 21.515,
   "max": 33
+ },
+ "averages": {
+  "Pre-ec5": {
+   "dots": 307,
+   "mean": 0.1939568400371836,
+   "sem_over_dots": 0.007476306237615337,
+   "reported_mean": 0.194,
+   "equal_at_3_decimals": true
+  },
+  "Initial-ec5": {
+   "dots": 376,
+   "mean": 0.24908511085672339,
+   "sem_over_dots": 0.006654392972425637,
+   "reported_mean": 0.249,
+   "equal_at_3_decimals": true
+  },
+  "Post-ec5": {
+   "dots": 722,
+   "mean": 0.6252939333800838,
+   "sem_over_dots": 0.003773344888859551,
+   "reported_mean": 0.625,
+   "equal_at_3_decimals": true
+  }
  }
 }
