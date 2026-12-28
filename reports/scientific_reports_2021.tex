@@ -9,7 +9,7 @@
 \newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad SCIENTIFIC REPORTS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
 \begin{document}
-\topline{1 of 2}
+\topline{1 of 3}
 {\huge\bfseries A repeated pattern in the dot heights\\[3pt] of Figures 10c and 10d\par}
 \textbf{Analysis by Jack Vu}, Rice University
 
@@ -17,23 +17,23 @@ F. Donnarumma et al., \textit{A framework to identify structured behavioral patt
 \href{https://doi.org/10.1038/s41598-020-79744-7}{\textcolor{ink}{doi:10.1038/s41598-020-79744-7}}
 
 \head{What the comparison shows}
-The two panels plot coefficient sparsity against trial duration and maze complexity, respectively. In each panel, the 30 dots for each day follow the same vertical pattern across all eight days once their location and spread are adjusted. The pattern differs between panels.
+The two panels plot coefficient sparsity against trial duration and maze complexity, respectively. In each panel, the 30 dots for each day follow the same vertical pattern across all eight days once their location and spread are adjusted.
 
 Two sequences from a reconstruction of MATLAB's \texttt{randn} generator fit all 480 plotted heights to within $1.5\times10^{-6}$ coefficient sparsity units. The fit uses a separate offset and scale for each day in each panel. It does not predict the daily levels or the horizontal positions.
 
+\textbf{The two panels share their centres but not their noise.} Both plot coefficient sparsity for the same eight days. For each day, one centre and one spread fit the dots in both panels. Only the random numbers differ. The dots therefore cannot be one set of 30 measured values drawn in two plots.
+
 \head{What remains open}
-\textbf{What does each dot represent?} One possibility is that the plotting procedure added variation around daily summaries for display. The published coordinates alone cannot establish how the authors made the plots or whether the variation entered any statistical analysis.
+\textbf{Why was the noise added?} The likeliest reason, in my view, is display: a way to show a cloud of points around each daily value. The published coordinates cannot confirm this, and I found no mention of it in the article.
 
 This comparison gives no basis for concluding that the authors fabricated observations, that the underlying data are unreliable, or that the study's conclusions are wrong.
 
 \medskip
 \includegraphics[width=\linewidth]{figures/rodent.pdf}
 
-{\small \textbf{Comparison by day.} Circles show heights extracted from the article. Crosses show heights calculated from the fitted sequences. The symbols overlap at this scale. The horizontal axis here groups dots by day. The original panels use trial duration and spatial complexity. Draw indices start at zero.\par}
-\vfill
-{\small\color{ink}\textbf{Author contact.} Giovanni Pezzulo and Caleb Kemere were contacted on 27 December 2026 about the figure.}
+{\small \textbf{Comparison by day.} Circles show heights extracted from the article. Crosses show heights calculated from the fitted sequences. The symbols overlap at this scale. The original panels use trial duration and spatial complexity on the horizontal axis.\par}
 \newpage
-\topline{2 of 2}
+\topline{2 of 3}
 {\huge\bfseries How the comparison was made\par}
 \head{Extracting the plotted values}
 The extraction script reads the centres of the vector markers on page 12 of the article PDF. It assigns days by the legend colours and uses gridlines to convert vertical coordinates to coefficient sparsity units. The coordinates have finite precision. The reported tolerance describes how closely the fitted values match those coordinates. It says nothing about the precision of experimental measurements.
@@ -55,13 +55,49 @@ Panel & Indices (zero-based) & Smallest $r$ across days & Largest control $|r|$\
 \end{center}
 Repeating the search for seeds 1 through 200 gave the control maxima above, rounded to three decimals. None produced a comparable fit. These controls do not give a probability that the pattern arose by chance.
 
+\head{Comparing the two panels}
+If each dot were a measured value, the same day should show the same 30 heights in both panels. It does not, even when the heights are sorted. The largest gap between sorted heights is about 0.006 on every day, thousands of times the fitting error.
+
+The fitted centres ($A$) and spreads ($B$) do agree. Fitting both panels together, with one centre and one spread per day, reproduces all 480 heights to within $1.7\times10^{-6}$.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Centre $A$} & \multicolumn{2}{c}{Spread $B$} & \multicolumn{2}{c}{Read from Figure 9b}\\
+Day & 10c & 10d & 10c & 10d & Mean & Error bar\\
+\midrule
+1 & 0.276924 & 0.276923 & 0.009454 & 0.009454 & 0.255 & 0.040\\
+2 & 0.284251 & 0.284251 & 0.009365 & 0.009365 & 0.264 & 0.039\\
+3 & 0.289626 & 0.289625 & 0.009448 & 0.009448 & 0.269 & 0.040\\
+4 & 0.382740 & 0.382739 & 0.008771 & 0.008771 & 0.365 & 0.037\\
+5 & 0.284467 & 0.284466 & 0.009450 & 0.009451 & 0.265 & 0.041\\
+6 & 0.283361 & 0.283360 & 0.009379 & 0.009379 & 0.262 & 0.040\\
+7 & 0.271743 & 0.271742 & 0.009371 & 0.009371 & 0.252 & 0.040\\
+8 & 0.330120 & 0.330119 & 0.009479 & 0.009479 & 0.314 & 0.042\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\newpage
+\topline{3 of 3}
+\head{What this means}
+\textbf{The dots are not 240 observations.} Each panel holds eight daily values, each drawn as 30 dots. All 30 share one horizontal position. A reader could take them for the 30 dictionaries.
+
+\textbf{The scatter is not a measure of uncertainty.} The error bars in Figure 9b are 4.2 to 4.5 times the spread used for the dots. The days look more sharply separated in Figure 10 than in Figure 9b.
+
+\textbf{The daily values may still be sound.} The noise sits on top of them and says nothing against them. I found no statistical test in the article that uses these dots. The point that days 4 and 8 stand out also rests on Figures 9b, 10a and 10b.
+
+A note in the caption saying how the dots were made, or a plot of the 30 actual values, would settle the matter.
+
 \head{How Figure 9b relates to the result}
 Across eight days, the fitted offsets for Figure 10c correlate closely with the daily values read from Figure 9b ($r=0.9993$). The offsets are approximately 0.016 to 0.022 units higher. The reason for that difference is unclear. Figure 9b served only as a comparison. The sequence search covered Figures 10c and 10d alone.
 
-The paper also draws on Figures 9b, 10a and 10b to discuss how days 4 and 8 differ from the other days. Figure 9 describes 30 dictionaries of movement patterns. Figure 10 has 30 dots per day in each scatter plot. I found no explicit statement in the article or supplement linking each dot to one dictionary or explaining how the scatter was drawn.
+The paper also draws on Figures 9b, 10a and 10b to discuss how days 4 and 8 differ from the other days. Figure 9 describes 30 dictionaries of movement patterns. Figure 10 has 30 dots per day in each scatter plot. I found no statement in the article or supplement explaining how the scatter was drawn.
 
 \head{Sources and scope}
-The Metascience Observatory previously flagged the figure. This check used the published PDF. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+The Metascience Observatory previously flagged the figure. The comparison between the two panels was added here after the authors were contacted. This check used the published PDF. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} Giovanni Pezzulo and Caleb Kemere were contacted on 27 December 2026 about the figure.}
 
 {\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code, extracted coordinates and results}\quad github.com/jackrvu/rice-rng-verification}}
 \end{document}

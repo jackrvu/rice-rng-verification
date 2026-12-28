@@ -45,4 +45,23 @@ A = {c["day"]: c["A"] for c in out["columns"] if c["panel"] == "c"}
 gap = [A[d] - m[d] for d in m]
 out["fig9b"] = dict(correlation=float(np.corrcoef(list(m.values()), [A[d] for d in m])[0, 1]), gap_min=min(gap), gap_max=max(gap))
 print("daily centres vs Fig. 9b means:", out["fig9b"])
+# Same day, two panels: the same centre and spread, but different noise?
+C = {(c["panel"], c["day"]): c for c in out["columns"]}
+err = {int(r["day"]): float(r["error_bar_half_length"]) for r in csv.DictReader(open(root / "data/rodent_fig9b_means.csv"))}
+rows = []
+for d in m:
+    c, e = C["c", d], C["d", d]
+    yc, yd = np.array(cols["c", d]), np.array(cols["d", d])
+    y, z = np.r_[yc, yd], np.r_[z0[c["position"]:c["position"] + 30], z0[e["position"]:e["position"] + 30]]
+    b, a = np.polyfit(z, y, 1)                                    # one centre and spread for both panels' 60 dots
+    rows.append(dict(day=d, A_c=c["A"], A_d=e["A"], B_c=c["B"], B_d=e["B"], joint_fit_max_resid=float(np.abs(y - a - b * z).max()),
+                     r_between_panels=float(np.corrcoef(yc, yd)[0, 1]), sorted_heights_max_gap=float(np.abs(np.sort(yc) - np.sort(yd)).max()),
+                     sample_mean_c=float(yc.mean()), sample_mean_d=float(yd.mean()), fig9b_error_bar_over_B=err[d] / c["B"]))
+    print("both panels", {k: (v if k == "day" else float(f"{v:.7g}")) for k, v in rows[-1].items()})
+x = {}
+for r in csv.DictReader(open(root / "data/rodent_fig10_dots.csv")):
+    x.setdefault((r["panel"], int(r["day"])), set()).add(float(r["x_pt"]))
+out["both_panels"] = dict(days=rows, max_A_gap=max(abs(r["A_c"] - r["A_d"]) for r in rows), max_B_gap=max(abs(r["B_c"] - r["B_d"]) for r in rows),
+                          max_joint_resid=max(r["joint_fit_max_resid"] for r in rows), horizontal_positions_per_day=max(map(len, x.values())))
+print({k: v for k, v in out["both_panels"].items() if k != "days"})
 json.dump(out, open(root / "results/rodent.json", "w"), indent=1)
