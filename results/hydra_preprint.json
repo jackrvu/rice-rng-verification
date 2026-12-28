@@ -1,0 +1,83 @@
+{
+ "blind": {
+  "post other pairs": {
+   "dots": 556,
+   "inside_matches": 60,
+   "other_seeds_max": 0,
+   "first": {
+    "dot": 88,
+    "draw": 1498,
+    "scale": 0.151,
+    "offset": 0.695
+   }
+  },
+  "post ec5 pairs": {
+   "dots": 129,
+   "inside_matches": 38,
+   "other_seeds_max": 0,
+   "first": {
+    "dot": 20,
+    "draw": 2318,
+    "scale": 0.25,
+    "offset": 0.499
+   }
+  },
+  "initial ec5 pairs": {
+   "dots": 50,
+   "inside_matches": 20,
+   "other_seeds_max": 0,
+   "first": {
+    "dot": 4,
+    "draw": 2202,
+    "scale": 0.3,
+    "offset": 0.1
+   }
+  },
+  "pre other pairs": {
+   "dots": 307,
+   "inside_matches": 165,
+   "other_seeds_max": 0,
+   "first": {
+    "dot": 101,
+    "draw": 2,
+    "scale": 0.32,
+    "offset": -0.0
+   }
+  },
+  "initial other pairs": {
+   "dots": 314,
+   "inside_matches": 212,
+   "other_seeds_max": 0,
+   "first": {
+    "dot": 100,
+    "draw": 1152,
+    "scale": 0.251,
+    "offset": -0.001
+   }
+  }
+ },
+ "ec5_pairs": {
+  "initial": {
+   "preprint": 50,
+   "published": 50,
+   "same_in_order": 50,
+   "shuffled_max": 16
+  },
+  "post": {
+   "preprint": 129,
+   "published": 128,
+   "same_in_order": 128,
+   "shuffled_max": 28
+  }
+ },
+ "means": {
+  "pre": 0.19342653654220754,
+  "initial": 0.2459767202532077,
+  "post": 0.6199808036419892
+ },
+ "totals": {
+  "pre": 307,
+  "initial": 364,
+  "post": 685
+ }
+}
