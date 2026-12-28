@@ -8,13 +8,13 @@ Do numbers in published figures match the output of a random number generator? T
 
 | Paper | Result | Report |
 |---|---|---|
-| Zhou et al., *Nature* 2019, Ext. Data Fig. 2a | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. | [PDF](reports/nature_2019.pdf) |
+| Zhou et al., *Nature* 2019, Ext. Data Figs. 2a and 7 | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. In Fig. 7's data, the 24- and 48-second sheets are identical; no generator match was found in that file. | [PDF](reports/nature_2019.pdf) |
 | Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. The averages of all the dots at the three time points equal the averages the article reports, to three decimals. | [PDF](reports/neural_development_2024.pdf) |
 | Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | In each panel, one 30-number sequence fits the vertical positions of the dots across all eight days after a separate shift and scaling for each day. The two sequences come from a reconstruction of MATLAB’s `randn`. The figure alone cannot establish what the dots represent or whether the scatter was added for display. | [PDF](reports/scientific_reports_2021.pdf) |
 
 **Authors.** I emailed corresponding authors of all three papers on 27 December 2026.
 
-**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match and temperature shift, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. AI tools assisted with the code, checks and drafting.
+**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. AI tools assisted with the code, checks and drafting.
 
 **Corrections.** If something here is wrong, please open an issue.
 
@@ -28,10 +28,12 @@ python extract_dots.py 13064_2024_194_MOESM4_ESM.pdf RODENT_ARTICLE.pdf   # opti
 python verify_rodent.py
 python verify_hydra.py
 python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
+python verify_nature_ed7.py 41586_2019_1486_MOESM8_ESM.xlsx
 ```
 
 | File (not redistributed here) | From | SHA-256 |
 |---|---|---|
 | `41586_2019_1486_MOESM4_ESM.xlsx` | [Nature article](https://doi.org/10.1038/s41586-019-1486-7) | `2305a6c60b5b18874aeb3af4c0ae698df286268ddaa25b5fb99eea16362e9160` |
+| `41586_2019_1486_MOESM8_ESM.xlsx` | [Nature article](https://doi.org/10.1038/s41586-019-1486-7) | `8ca5b96598bb7a0f4e179f7878420ddf172d21eec2ea075fdaded75646a28f38` |
 | `13064_2024_194_MOESM4_ESM.pdf` | [Neural Development article](https://doi.org/10.1186/s13064-024-00194-2) | `896e8bac52183de586e857d2c616614b35e1c436c7d18ec6c8d3fa08538dc297` |
 | Article PDF | [Scientific Reports article](https://doi.org/10.1038/s41598-020-79744-7) | `88351a4b6318b1be3eaea68df18d308fad14670a288dc67566cafaabeeae822f` |

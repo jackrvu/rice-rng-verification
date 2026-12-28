@@ -9,30 +9,32 @@
 \newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad NATURE \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
 \begin{document}
-\topline{1 of 2}
-{\huge\bfseries A number sequence in the source data\\[3pt] for Extended Data Figure 2a\par}
+\topline{1 of 3}
+{\huge\bfseries A number sequence and a duplicate\\[3pt] in the source data\par}
 \textbf{Analysis by Jack Vu}, Rice University
 
 P. Zhou et al., \textit{Electron pairing in the pseudogap state revealed by shot noise in copper oxide junctions}, Nature 572, 493--496 (2019). \href{https://doi.org/10.1038/s41586-019-1486-7}{\textcolor{ink}{doi:10.1038/s41586-019-1486-7}}
 
 \head{What the comparison shows}
-The source data list resistance against temperature. All 1,920 resistance values below 37~K equal $0.05+0.05z$ to all 8 decimal places, where $z$ is the next value in a reconstruction of MATLAB's \texttt{randn} sequence. The values are consecutive and in order, with none missing.
+\textbf{Extended Data Figure 2a.} The source data list resistance against temperature. All 1,920 resistance values below 37~K equal $0.05+0.05z$ to all 8 decimal places, where $z$ is the next value in a reconstruction of MATLAB's \texttt{randn} sequence. The values are consecutive and in order, with none missing.
 
 The 1,920 temperatures beside them equal temperatures from the near-300~K end of the same column minus 263~K. Together these rows make up the whole near-zero-resistance part of the curve below 37~K.
 
-\head{What remains open}
-\textbf{How did these values enter the file?} The file alone cannot show who produced them, how or why. The senior author, Douglas Natelson, addressed the figure in a \href{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}{\textcolor{ink}{public statement}} on 18 December 2026. It says the panel was improperly generated and substituted by one author without the coauthors' knowledge. It also says the original data were recovered and the sample was remeasured.
+\textbf{Extended Data Figure 7.} The sheets labelled as 24-second and 48-second noise averages are identical in all 3,001 rows. Only the title differs. The senior author has acknowledged this duplicate.
 
-This comparison covers one supporting figure. It does not test the shot-noise data behind the paper's main claims, and says nothing about whether those claims hold.
+\head{What remains open}
+\textbf{How did the generated values enter the file?} The file alone cannot show who produced them, how or why. The senior author, Douglas Natelson, addressed the figure in a \href{https://nanoscale.blogspot.com/2026/12/upcoming-correction.html}{\textcolor{ink}{public statement}} on 18 December 2026. It says the panel was improperly generated and substituted by one author without the coauthors' knowledge. It also says the original data were recovered and the sample was remeasured.
+
+This comparison covers two supporting figures. It does not test the shot-noise data behind the paper's main claims, and says nothing about whether those claims hold.
 
 \medskip
 \includegraphics[width=\linewidth]{figures/nature.pdf}
 
 {\small \textbf{Resistance against temperature.} Left: the full sweep, with matching rows in red. Right: the first 60 matching rows. Circles show the source data. Crosses show values calculated from the sequence.\par}
 \vfill
-{\small\color{ink}\textbf{Author contact.} Douglas Natelson and Ivan Bo\v{z}ovi\'c were contacted on 27 December 2026 about the figure.}
+{\small\color{ink}\textbf{Author contact.} Douglas Natelson and Ivan Bo\v{z}ovi\'c were contacted on 27 December 2026 about Extended Data Figure 2a.}
 \newpage
-\topline{2 of 2}
+\topline{2 of 3}
 {\huge\bfseries How the comparison was made\par}
 
 \head{Reading the source data}
@@ -50,11 +52,18 @@ In the file, resistance falls from about 79~ohms at 49~K to within 0.3~ohm of ze
 \head{Comparing the temperatures}
 After adding 263~K, the first 960 temperatures match the start of the column in order, and the last 960 match its end.
 
+\head{Checking the noise averages in Extended Data Figure 7}
+The file, \texttt{41586\_2019\_1486\_MOESM8\_ESM.xlsx}, holds seven noise spectra averaged for 3 to 96 seconds. The point-to-point scatter between 50 and 290~kHz should shrink as averaging time grows. It falls from 14.5\% at 3 seconds to 3.3\% at 96 seconds. The 48-second sheet is out of line because it repeats the 24-second value of 6.0\%.
+
+The scatter was also compared with \texttt{rand} and \texttt{randn} output for seeds 0 to 3. No sheet matched. The test found a 2\% random term planted in every sheet except the 3-second one, where it is not sensitive enough. It cannot rule out smaller terms or other generators.
+
+\newpage
+\topline{3 of 3}
 \head{Later updates and my assessment}
 The statement first said that the known issues did not affect the paper's conclusions. An update on 19 December reported new concerns about archived noise data. An update on 21 December confirmed additional issues with the paper's data, without saying which data. The paper's main evidence is its shot-noise measurements. In my view, readers should treat that evidence with caution until the authors' review is complete. This is my opinion, based on the public statement. My comparison did not test those measurements.
 
 \head{Sources and scope}
-\href{https://blacklight.science/posts/papers-report-rng-data/recipes/Ns41586-019-1486-7/}{\textcolor{ink}{Blacklight}} previously reported both the resistance match and the 263~K temperature shift. This report is a separate check of those two findings, using the published source data file. The analysis did not examine the authors' original measurements or processing code. AI tools assisted with the code, checks and drafting.
+\href{https://blacklight.science/posts/papers-report-rng-data/recipes/Ns41586-019-1486-7/}{\textcolor{ink}{Blacklight}} previously reported both the resistance match and the 263~K temperature shift. They also reported the duplicated sheet. This report is a separate check of those findings, using the published source data files. Blacklight reports further issues in the paper's archived raw data, which I have not checked. The analysis did not examine the authors' original measurements or processing code. AI tools assisted with the code, checks and drafting.
 
 {\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
 \end{document}
