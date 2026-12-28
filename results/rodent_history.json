@@ -1,0 +1,194 @@
+{
+ "scatter_plot_in_text": {
+  "v1": false,
+  "v2": true
+ },
+ "figure10_records": [
+  {
+   "file": "SpeedRat067.pdf",
+   "created": "D:20200711191550+02'00'",
+   "made_by": "(MATLAB, The Mathworks, Inc. Version 9.3.0.713579 (R2017b). Operating System: Windows 10)",
+   "source": "D:/tmp/RAT_REVISION/SpeedRat067.eps",
+   "converted_by": "GPL Ghostscript 9.52"
+  },
+  {
+   "file": "ComplexityRat067-eps-converted-to.pdf",
+   "created": "D:20201001205337Z00'00'",
+   "made_by": "(MATLAB, The Mathworks, Inc. Version 9.3.0.713579 (R2017b). Operating System: Windows 10)",
+   "source": "D:/tmp/RAT_REVISION/ComplexityRat067.eps",
+   "converted_by": "GPL Ghostscript 9.26"
+  },
+  {
+   "file": "ScatterComplexityR01.pdf",
+   "created": "D:20201001222253+02'00'",
+   "made_by": "(MATLAB, The Mathworks, Inc. Version 9.3.0.713579 (R2017b). Operating System: Windows 10)",
+   "source": "D:/tmp/RAT_REVISION/ScatterComplexityR01.eps",
+   "converted_by": "GPL Ghostscript 9.52"
+  },
+  {
+   "file": "ScatterTimeR01.pdf",
+   "created": "D:20201001224410+02'00'",
+   "made_by": "(MATLAB, The Mathworks, Inc. Version 9.3.0.713579 (R2017b). Operating System: Windows 10)",
+   "source": "D:/tmp/RAT_REVISION/ScatterTimeR01.eps",
+   "converted_by": "GPL Ghostscript 9.52"
+  },
+  {
+   "file": "FIGURE10.pdf",
+   "created": "D:20201001225634+02'00'",
+   "made_by": "TeX",
+   "source": "",
+   "converted_by": "pdfTeX-1.40.19"
+  }
+ ],
+ "v2_dots": [
+  {
+   "panel": "c",
+   "day": 1,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999736752
+  },
+  {
+   "panel": "c",
+   "day": 2,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999826366
+  },
+  {
+   "panel": "c",
+   "day": 3,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999771574
+  },
+  {
+   "panel": "c",
+   "day": 4,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999831647
+  },
+  {
+   "panel": "c",
+   "day": 5,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999674598
+  },
+  {
+   "panel": "c",
+   "day": 6,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999838193
+  },
+  {
+   "panel": "c",
+   "day": 7,
+   "n": 30,
+   "position": 4041,
+   "r": 0.9999999999801726
+  },
+  {
+   "panel": "c",
+   "day": 8,
+   "n": 30,
+   "position": 4041,
+   "r": 0.999999999983872
+  },
+  {
+   "panel": "d",
+   "day": 1,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999810485
+  },
+  {
+   "panel": "d",
+   "day": 2,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999784696
+  },
+  {
+   "panel": "d",
+   "day": 3,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999796416
+  },
+  {
+   "panel": "d",
+   "day": 4,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999760495
+  },
+  {
+   "panel": "d",
+   "day": 5,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999754372
+  },
+  {
+   "panel": "d",
+   "day": 6,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999720826
+  },
+  {
+   "panel": "d",
+   "day": 7,
+   "n": 30,
+   "position": 3741,
+   "r": 0.999999999975979
+  },
+  {
+   "panel": "d",
+   "day": 8,
+   "n": 30,
+   "position": 3741,
+   "r": 0.9999999999770454
+  }
+ ],
+ "averages": {
+  "v1": [
+   0.255343,
+   0.264366,
+   0.269202,
+   0.36476,
+   0.26505,
+   0.261883,
+   0.251668,
+   0.314486
+  ],
+  "published": [
+   0.255343,
+   0.264365,
+   0.269202,
+   0.364761,
+   0.26505,
+   0.261882,
+   0.251668,
+   0.314486
+  ],
+  "largest_gap": 9.310472641188561e-07
+ },
+ "horizontal": {
+  "c": 0.9999999999044097,
+  "d": 0.9999999999837065
+ },
+ "fig11": {
+  "printed": [
+   81.4724,
+   90.5792
+  ],
+  "matlab_default_rand_x100": [
+   81.4724,
+   90.5792
+  ]
+ }
+}

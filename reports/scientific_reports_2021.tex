@@ -9,7 +9,7 @@
 \newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad SCIENTIFIC REPORTS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
 \begin{document}
-\topline{1 of 3}
+\topline{1 of 4}
 {\huge\bfseries A repeated pattern in the dot heights\\[3pt] of Figures 10c and 10d\par}
 \textbf{Analysis by Jack Vu}, Rice University
 
@@ -24,22 +24,22 @@ Two sequences from a reconstruction of MATLAB's \texttt{randn} generator fit all
 \textbf{The two panels share their centres but not their noise.} Both plot coefficient sparsity for the same eight days. For each day, one centre and one spread fit the dots in both panels. Only the random numbers differ. The dots therefore cannot be one set of 30 measured values drawn in two plots.
 
 \head{What remains open}
-\textbf{Why was the noise added?} The likeliest reason, in my view, is display: a way to show a cloud of points around each daily value. The published coordinates cannot confirm this, and I found no mention of it in the article.
+\textbf{Why was the noise added?} The likeliest reason, in my view, is display: a way to show a cloud of points around each daily value. I found no mention of it in the article, its supplement or its preprints. File records show the panels were made during revision, seven months after the first preprint (page 4). They do not show who made them or why.
 
 This comparison gives no basis for concluding that the authors fabricated observations, that the underlying data are unreliable, or that the study's conclusions are wrong.
 
 \medskip
 \includegraphics[width=\linewidth]{figures/rodent.pdf}
 
-{\small \textbf{Comparison by day.} Circles show heights extracted from the article. Crosses show heights calculated from the fitted sequences. The symbols overlap at this scale. The original panels use trial duration and spatial complexity on the horizontal axis.\par}
+{\small \textbf{Comparison by day.} Circles show heights extracted from the article. Crosses show heights calculated from the fitted sequences. The horizontal axis here is the day, not the original measure.\par}
 \newpage
-\topline{2 of 3}
+\topline{2 of 4}
 {\huge\bfseries How the comparison was made\par}
 \head{Extracting the plotted values}
 The extraction script reads the centres of the vector markers on page 12 of the article PDF. It assigns days by the legend colours and uses gridlines to convert vertical coordinates to coefficient sparsity units. The coordinates have finite precision. The reported tolerance describes how closely the fitted values match those coordinates. It says nothing about the precision of experimental measurements.
 
 \head{Searching for a matching sequence}
-For each of the 16 groups, the script keeps the 30 markers in PDF drawing order. It compares their heights with every consecutive block of 30 values in the first 20,000 draws from the repository's reconstruction of MATLAB's \texttt{randn} sequence at seed 0. The implementation checks its first ten normal draws against rounded reference values. The match cannot identify the software used to prepare the original figure.
+For each of the 16 groups, the script keeps the 30 markers in PDF drawing order. It compares their heights with every consecutive block of 30 values in the first 20,000 draws from the repository's reconstruction of MATLAB's \texttt{randn} sequence at seed 0. The implementation checks its first ten normal draws against rounded reference values. The match alone cannot identify the software. The file records on page 4 name MATLAB.
 
 The script selects the block with the largest absolute Pearson correlation and fits $y_i=A+Bz_i$ by least squares. Here $y_i$ is a plotted height, $z_i$ is a sequence value, and $A$ and $B$ are the offset and scale fitted for that group. Each panel yielded the same block for all eight days.
 
@@ -78,7 +78,7 @@ Day & 10c & 10d & 10c & 10d & Mean & Error bar\\
 \end{center}
 
 \newpage
-\topline{3 of 3}
+\topline{3 of 4}
 \head{What this means}
 \textbf{The dots are not 240 observations.} Each panel holds eight daily values, each drawn as 30 dots. All 30 share one horizontal position. A reader could take them for the 30 dictionaries.
 
@@ -93,8 +93,34 @@ Across eight days, the fitted offsets for Figure 10c correlate closely with the 
 
 The paper also draws on Figures 9b, 10a and 10b to discuss how days 4 and 8 differ from the other days. Figure 9 describes 30 dictionaries of movement patterns. Figure 10 has 30 dots per day in each scatter plot. I found no statement in the article or supplement explaining how the scatter was drawn.
 
+\newpage
+\topline{4 of 4}
+{\huge\bfseries When the panels were made\par}
+\head{Two preprints}
+The \href{https://doi.org/10.1101/2020.03.02.967489}{\textcolor{ink}{bioRxiv preprint}} has two versions. The first, posted on 3 March 2020, charts sparsity, time and complexity by day, with no scatter plots. Its eight sparsity averages equal those in the published Figure 9b to within $10^{-6}$. The second, posted on 9 January 2021, adds the two scatter panels. Its dots match the same draws as the published ones.
+
+\textbf{So the averages came first, and the dots were added later.} The dots' horizontal positions also match the daily values in Figures 10a and 10b ($r>0.999999999$). Only the vertical scatter was generated.
+
+\head{File records}
+The second preprint keeps a creation record for each part of Figure 10. The journal received the paper on 9 May 2020 and accepted it on 10 November 2020.
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Part & File & Recorded time (UTC+2) & First draw\\\midrule
+10a & \texttt{SpeedRat067} & 11 July 2020, 19:15 & \\
+10d & \texttt{ScatterComplexityR01} & 1 October 2020, 22:22 & 3741\\
+10c & \texttt{ScatterTimeR01} & 1 October 2020, 22:44 & 4041\\
+10b & \texttt{ComplexityRat067} & 1 October 2020, 22:53 & \\
+Assembled & \texttt{FIGURE10} & 1 October 2020, 22:56 & \\\bottomrule\end{tabular*}\end{center}
+All four parts name MATLAB R2017b on Windows 10 and a folder called \texttt{RAT\_REVISION}. The times are when each part was converted to PDF. The time for 10b was recorded in UTC and is converted here.
+
+\textbf{The clock and the random numbers agree.} Panel 10d was made first and uses earlier draws. Panel 10c came 21 minutes later and uses later ones. They start exactly 300 draws, or ten sets of 30, apart. This fits one MATLAB session started from its default seed.
+
+Figure 11, an openly labelled simulation, points the same way. It prints a grid-cell setting of (81.4724, 90.5792). MATLAB's first two default \texttt{rand} values are 0.814724 and 0.905792.
+
+\head{What the records do not show}
+They do not name who made the panels. They do not show whether a reviewer asked for them, or whether the coauthors knew how they were made. File records can be wrong if a clock is wrong, and they can be edited. The agreement with the random numbers makes an error in the order of the two panels unlikely. The original plotting script would settle how the dots were made.
+
 \head{Sources and scope}
-The Metascience Observatory previously flagged the figure. The comparison between the two panels was added here after the authors were contacted. This check used the published PDF. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+The Metascience Observatory previously flagged the figure. The panel comparison and file history were added here after the authors were contacted. This check used the published PDF and both preprints. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
 
 \vfill
 {\small\color{ink}\textbf{Author contact.} Giovanni Pezzulo and Caleb Kemere were contacted on 27 December 2026 about the figure.}
