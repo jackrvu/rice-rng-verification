@@ -14,7 +14,7 @@ Do numbers in published figures match the output of a random number generator? T
 
 **Authors.** I emailed corresponding authors of all three papers on 27 December 2026.
 
-**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) flagged the *Nature* figure and the [Metascience Observatory](https://metascienceobservatory.org) the other two, before these checks; the ten runs in the Hydra recipe test are the Observatory's. AI tools assisted with the code, checks and drafting.
+**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match and temperature shift, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. AI tools assisted with the code, checks and drafting.
 
 **Corrections.** If something here is wrong, please open an issue.
 
