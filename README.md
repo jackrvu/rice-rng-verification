@@ -18,7 +18,7 @@ These papers with Rice University authors were flagged elsewhere for repeated or
 
 | Paper | Result | Report |
 |---|---|---|
-| Malojirao et al., *Communications Biology* 2025, Figs. 4, 7, 9, S7 | Band strengths for **different proteins and experiments share five-digit endings**: 60 repeats among 265 values, against at most 3 in 2,000 simulations. Of 16 cell survival values shared with another experiment's layout, 2 are equal and 13 differ by a whole number. | [PDF](reports/hemin_2025.pdf) |
+| Malojirao et al., *Communications Biology* 2025, Figs. 4, 7, 9, S7 | Western blot values for **different proteins share decimal endings, fixed by row**: the sixth row ends in 15689 in all 14 tables tested. Across the file, 60 of 265 values repeat an ending, against at most 5 in 20,000 random trials. In two cell survival experiments, 16 of 20 paired values differ by an exact whole number. | [PDF](reports/hemin_2025.pdf) |
 | Ziojła et al., *Nature Communications* 2025, Figs. 2B-D, 3C | The source sheet for one gene comparison **holds a different one** (3,226 of 3,228 genes). The published plot looks right. Eight columns are printed twice in each knockout group. | [PDF](reports/stemcell_2025.pdf) |
 | Lee et al., *Nature Communications* 2023, Supp. Fig. 28 | Two implants' recordings **share all eight electrode readings for 118 of 241 hours**. | [PDF](reports/oxygenation_2023.pdf) |
 | Cheng et al., *Nature Communications* 2024, Fig. 3a | In the X-ray scan after treatment, **34 readings in a row appear twice**. | [PDF](reports/pfas_2024.pdf) |
@@ -49,6 +49,7 @@ python verify_rodent.py
 python verify_hydra.py
 python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
 python verify_nature_ed7.py 41586_2019_1486_MOESM8_ESM.xlsx
+python verify_hemin.py 42003_2025_7983_MOESM3_ESM.xlsx PMC12006456.1.pdf   # source data, then article PDF
 python verify_grief.py
 python verify_probiotic.py 12974_2025_3419_Fig7_HTML.jpg 12974_2025_3419_Fig8_HTML.jpg   # PubMed Central web figures
 python verify_images.py DIR     # DIR holds the PDFs named at the top of the script
@@ -61,3 +62,5 @@ python verify_sheets.py DIR     # DIR holds the workbooks named in the script
 | `41586_2019_1486_MOESM8_ESM.xlsx` | [Nature article](https://doi.org/10.1038/s41586-019-1486-7) | `8ca5b96598bb7a0f4e179f7878420ddf172d21eec2ea075fdaded75646a28f38` |
 | `13064_2024_194_MOESM4_ESM.pdf` | [Neural Development article](https://doi.org/10.1186/s13064-024-00194-2) | `896e8bac52183de586e857d2c616614b35e1c436c7d18ec6c8d3fa08538dc297` |
 | Article PDF | [Scientific Reports article](https://doi.org/10.1038/s41598-020-79744-7) | `88351a4b6318b1be3eaea68df18d308fad14670a288dc67566cafaabeeae822f` |
+| `42003_2025_7983_MOESM3_ESM.xlsx` | [Communications Biology article](https://doi.org/10.1038/s42003-025-07983-3) | `1ac3d5feba81c8a8af1254091209cd363312adb63db0802eceef78f3ed20e8a3` |
+| `PMC12006456.1.pdf` | [PubMed Central open data](https://pmc-oa-opendata.s3.amazonaws.com/PMC12006456.1/PMC12006456.1.pdf) | `03b51171fc28f4b68ae2c38d926c6f56c272de6d051b83e0d8c80ee42b12e4f0` |

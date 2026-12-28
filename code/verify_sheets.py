@@ -31,33 +31,6 @@ def pfas():
     return out
 
 
-def hemin():
-    """Malojirao et al. 2025: five-digit decimal endings shared by different values; viability in two experiments"""
-    w = book("42003_2025_7983_MOESM3_ESM.xlsx")
-    V = [(s.title, c.coordinate, c.value) for s in w for r in s.iter_rows() for c in r if num(c.value)]
-    end = lambda v: f"{v:.10g}".partition(".")[2]
-    T = collections.defaultdict(set)
-    n = collections.Counter()
-    for s, c, v in V:
-        if len(end(v)) >= 5:
-            T[end(v)[-5:]].add(round(v, 9)); n[s] += 1
-    distinct = len({round(v, 9) for s, c, v in V if len(end(v)) >= 5})
-    shared = {k: sorted(x) for k, x in T.items() if len(x) > 1}
-    rng = np.random.default_rng(0)
-    sim = [distinct - len(np.unique(rng.integers(0, 10 ** 5, distinct))) for _ in range(2000)]
-    where = lambda k: sorted(s + "!" + c for s, c, v in V if len(end(v)) >= 5 and end(v)[-5:] == k)
-    a, b = w["Figure 7"], w["Supplementary figure 7"]
-    pair = [(a.cell(37 + i, j).value, b.cell(15 + i, j).value) for i in range(4) for j in range(2, 6)]
-    f1 = w["Figure 1"]
-    ctrl = [tuple(f1.cell(r, c).value for r in range(32, 39)) for c in (3, 11, 19)]
-    ctrl2 = [tuple(f1.cell(r, c).value for r in range(32, 39)) for c in (2, 10, 18)]
-    return dict(distinct_values_with_5_decimals=distinct, values_sharing_an_ending=sum(map(len, shared.values())), extra_matches=distinct - len(T),
-                extra_matches_by_chance=dict(mean=float(np.mean(sim)), largest_of_2000=int(max(sim))),
-                largest_groups={k: dict(values=v, cells=where(k)) for k, v in sorted(shared.items(), key=lambda t: -len(t[1]))[:6]},
-                viability=dict(pairs=len(pair), equal=sum(x == y for x, y in pair), differ_by_whole_number=sum(x != y and abs((x - y) - round(x - y)) < 1e-6 for x, y in pair)),
-                fig1c_dmso_replicates_equal_across_53BP1_ATM_NFkB=[sum(len({t[i] for t in C}) == 1 for i in range(7)) for C in (ctrl2, ctrl)])
-
-
 def etv():
     """Ziojla et al. 2025: Fig. 3B/3C volcano data; Fig. 2B-D growth columns"""
     w = book("41467_2025_56591_MOESM6_ESM.xlsx"); d = book("41467_2025_56591_MOESM4_ESM.xlsx")
@@ -148,6 +121,6 @@ if __name__ == "__main__":
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     out = {}
-    for f in (pfas, hemin, etv, oxygen, protac, prostate, blade):
+    for f in (pfas, etv, oxygen, protac, prostate, blade):
         out[f.__name__] = f(); print(f"\n{f.__name__}: {f.__doc__}\n", json.dumps(out[f.__name__], ensure_ascii=False)[:2600])
     json.dump(dict(sha256=sha, **out), open(root / "results/sheets.json", "w"), indent=1, ensure_ascii=False, default=int)
