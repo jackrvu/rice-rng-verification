@@ -1,0 +1,1506 @@
+{
+ "order": {
+  "Pre-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 307,
+   "before_first_run": 101,
+   "after": 206,
+   "matches_after": 189
+  },
+  "Initial-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 149,
+   "before_first_run": 48,
+   "after": 101,
+   "matches_after": 100
+  },
+  "Initial-ec5 | tdTomato(-) vs. tdTomato(+)": {
+   "dots": 177,
+   "before_first_run": 53,
+   "after": 124,
+   "matches_after": 114
+  },
+  "Initial-ec5 | tdTomato(+) vs. tdTomato(+)": {
+   "dots": 50,
+   "before_first_run": 0,
+   "after": 50,
+   "matches_after": 45
+  },
+  "Post-ec5 | tdTomato(-) vs. tdTomato(-)": {
+   "dots": 233,
+   "before_first_run": 41,
+   "after": 192,
+   "matches_after": 189
+  },
+  "Post-ec5 | tdTomato(-) vs. tdTomato(+)": {
+   "dots": 361,
+   "before_first_run": 48,
+   "after": 313,
+   "matches_after": 311
+  },
+  "Post-ec5 | tdTomato(+) vs. tdTomato(+)": {
+   "dots": 128,
+   "before_first_run": 0,
+   "after": 128,
+   "matches_after": 104
+  }
+ },
+ "parts": {
+  "Pre": {
+   "first_part": 101,
+   "mean_first": 0.23354612254676557,
+   "added": 206,
+   "mean_added": 0.17454656074850505,
+   "mean_all": 0.1939568400371836,
+   "sem_all": 0.007476306237615337
+  },
+  "Initial": {
+   "first_part": 101,
+   "mean_first": 0.3102291344060023,
+   "added": 275,
+   "mean_added": 0.2266285785713519,
+   "mean_all": 0.24908511085672339,
+   "sem_all": 0.006654392972425637
+  },
+  "Post": {
+   "first_part": 89,
+   "mean_first": 0.6794803496032138,
+   "added": 633,
+   "mean_added": 0.6176753061386012,
+   "mean_all": 0.6252939333800838,
+   "sem_all": 0.003773344888859551
+  }
+ },
+ "ec5_pairs": {
+  "Initial-ec5": {
+   "dots": 50,
+   "draws": [
+    2198,
+    2247
+   ],
+   "equal": 45,
+   "different": 5,
+   "all_higher": true,
+   "differences": [
+    0.2,
+    0.3,
+    0.25,
+    0.12,
+    0.4
+   ],
+   "two_decimal_differences": 5
+  },
+  "Post-ec5": {
+   "dots": 128,
+   "draws": [
+    2298,
+    2425
+   ],
+   "equal": 103,
+   "different": 25,
+   "all_higher": true,
+   "differences": [
+    0.02,
+    0.0856,
+    0.3,
+    0.1617,
+    0.0777,
+    0.194,
+    0.16,
+    0.13,
+    0.2,
+    0.1553,
+    0.2,
+    0.16,
+    0.202,
+    0.18,
+    0.2018,
+    0.2422,
+    0.1,
+    0.3,
+    0.07,
+    0.2,
+    0.3,
+    0.1753,
+    0.3,
+    0.3,
+    0.0836
+   ],
+   "two_decimal_differences": 15
+  }
+ },
+ "dots_per_column": {
+  "1 initial": 20,
+  "1 post": 20,
+  "1 pre": 18,
+  "2 initial": 20,
+  "2 post": 20,
+  "2 pre": 20,
+  "3 initial": 20,
+  "3 post": 20,
+  "3 pre": 20,
+  "4 initial": 20,
+  "4 post": 20,
+  "4 pre": 19,
+  "5 initial": 19,
+  "5 post": 20,
+  "5 pre": 20
+ },
+ "sideways_offsets_whole_steps": [
+  296,
+  296
+ ],
+ "column_pairs": [
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 20,
+   "steps": {
+    "-3": 1,
+    "-2": 1,
+    "-1": 1,
+    "0": 17
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 4 initial",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 20,
+   "steps": {
+    "0": 4,
+    "2": 16
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 4 pre",
+   "b": "Hydra 5 initial",
+   "dots": [
+    19,
+    19
+   ],
+   "paired": 19,
+   "steps": {
+    "0": 19
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 2 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 10,
+   "steps": {
+    "0": 10
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 4 pre",
+   "dots": [
+    18,
+    19
+   ],
+   "paired": 7,
+   "steps": {
+    "0": 7
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 5 initial",
+   "dots": [
+    18,
+    19
+   ],
+   "paired": 7,
+   "steps": {
+    "0": 7
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 pre",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 7,
+   "steps": {
+    "-3": 1,
+    "-2": 1,
+    "0": 5
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 pre",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 7,
+   "steps": {
+    "-3": 1,
+    "-2": 1,
+    "0": 5
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 2 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 5,
+   "steps": {
+    "0": 4,
+    "2": 1
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 5,
+   "steps": {
+    "-1": 1,
+    "0": 4
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 5,
+   "steps": {
+    "0": 5
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 5,
+   "steps": {
+    "0": 5
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 pre",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 5,
+   "steps": {
+    "0": 4,
+    "1": 1
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 4 pre",
+   "b": "Hydra 5 pre",
+   "dots": [
+    19,
+    20
+   ],
+   "paired": 5,
+   "steps": {
+    "0": 5
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 5 initial",
+   "b": "Hydra 5 pre",
+   "dots": [
+    19,
+    20
+   ],
+   "paired": 5,
+   "steps": {
+    "0": 5
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 3,
+   "steps": {
+    "0": 3
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 3,
+   "steps": {
+    "0": 3
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 3,
+   "steps": {
+    "0": 3
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 2 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 2,
+   "steps": {
+    "-1": 1,
+    "0": 1
+   },
+   "control_max": 4
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 2,
+   "steps": {
+    "-1": 1,
+    "4": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 2,
+   "steps": {
+    "-1": 1,
+    "0": 1
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 2,
+   "steps": {
+    "-4": 1,
+    "2": 1
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 3 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "-3": 1
+   },
+   "control_max": 4
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 1,
+   "steps": {
+    "4": 1
+   },
+   "control_max": 4
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 1,
+   "steps": {
+    "4": 1
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "4": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 2 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "1": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 3 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "0": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 3 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "0": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 1,
+   "steps": {
+    "1": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 1,
+   "steps": {
+    "1": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "1": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 3 pre",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "3": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "1": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 3 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "-2": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "0": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "-2": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "0": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "4": 1
+   },
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 3 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "-4": 1
+   },
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 1,
+   "steps": {
+    "0": 1
+   },
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 1 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 0
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 1 pre",
+   "dots": [
+    20,
+    18
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 2 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 2 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 3 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 initial",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 1 pre",
+   "dots": [
+    20,
+    18
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 0
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 2 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 0
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 post",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 2 initial",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 2 post",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 0
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 2 pre",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 3 initial",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 3 post",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 0
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 4 initial",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 4 post",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 0
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 5 post",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 1 pre",
+   "b": "Hydra 5 pre",
+   "dots": [
+    18,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 2 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 3 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 3 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 initial",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 2 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 3 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 post",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 3 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 3 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 2 pre",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 initial",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 3 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 3 post",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 3 pre",
+   "b": "Hydra 4 initial",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 3
+  },
+  {
+   "a": "Hydra 3 pre",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 3 pre",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 4 initial",
+   "b": "Hydra 4 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 4 initial",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 4 initial",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 4 initial",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 4 post",
+   "b": "Hydra 4 pre",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 4 post",
+   "b": "Hydra 5 initial",
+   "dots": [
+    20,
+    19
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 4 post",
+   "b": "Hydra 5 post",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 4 post",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 4 pre",
+   "b": "Hydra 5 post",
+   "dots": [
+    19,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 2
+  },
+  {
+   "a": "Hydra 5 initial",
+   "b": "Hydra 5 post",
+   "dots": [
+    19,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  },
+  {
+   "a": "Hydra 5 post",
+   "b": "Hydra 5 pre",
+   "dots": [
+    20,
+    20
+   ],
+   "paired": 0,
+   "steps": {},
+   "control_max": 1
+  }
+ ],
+ "tracked_cells": {
+  "negative_positive": [
+   [
+    [
+     13,
+     0
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     13,
+     9
+    ]
+   ],
+   [
+    [
+     10,
+     0
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   [
+    [
+     8,
+     0
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     13,
+     7
+    ]
+   ],
+   [
+    [
+     9,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     6
+    ]
+   ]
+  ],
+  "totals": [
+   56,
+   62,
+   86
+  ],
+  "possible_pairs": [
+   307,
+   364,
+   722
+  ],
+  "plotted": [
+   307,
+   376,
+   722
+  ]
+ },
+ "dunn_sidak": {
+  "pre | initial, other": 0.09845436865085289,
+  "pre | initial, ++": 0.06290044748725176,
+  "pre | post, other": 0.0,
+  "pre | post, ++": 0.0,
+  "initial, other | initial, ++": 0.8339216528823625,
+  "initial, other | post, other": 0.0,
+  "initial, other | post, ++": 0.0,
+  "initial, ++ | post, other": 0.0,
+  "initial, ++ | post, ++": 0.0,
+  "post, other | post, ++": 0.2643831127672519
+ }
+}
