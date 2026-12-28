@@ -22,7 +22,7 @@ This paper was flagged elsewhere for repeated values, not for generated numbers.
 
 **Authors.** I emailed corresponding authors of the first three papers on 27 December 2026. The authors of the hemin paper (Malojirao et al.) have not yet been contacted.
 
-**Sources.** Every check runs on the paper's own published files, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. [anomalies.io](https://anomalies.io/cards/PMC12006456-sheets.html) first reported the cell survival values in the hemin paper. AI tools assisted with the code, checks and drafting.
+**Sources.** Every check runs on the paper's own published files, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. [anomalies.io](https://anomalies.io/cards/PMC12006456-sheets.html) first reported the cell survival values in the hemin paper. The row pattern in its western blot values and the mismatches with its printed bars are, to my knowledge, first reported here by Jack Vu. AI tools assisted with the code, checks and drafting.
 
 **Corrections.** If something here is wrong, please open an issue.
 
