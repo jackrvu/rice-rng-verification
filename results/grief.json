@@ -1,0 +1,379 @@
+{
+ "summary": {
+  "rows": 13,
+  "same_sd_high": 12,
+  "same_sd_low": 12,
+  "misfit_grief": [
+   "Physical activity",
+   "Age",
+   "Sleep quality (PSQI)",
+   "Comorbidity index"
+  ],
+  "misfit_depression": [
+   "Physical activity",
+   "Age",
+   "Education",
+   "BMI",
+   "Days since passing",
+   "Family income",
+   "Sleep quality (PSQI)",
+   "Comorbidity index",
+   "IL-17A",
+   "IL-2",
+   "TNF-a"
+  ]
+ },
+ "rows": [
+  {
+   "variable": "Physical activity",
+   "same_sd_high": false,
+   "same_sd_low": false,
+   "grief": {
+    "implied_sd": 3861.747,
+    "range": [
+     3861.742,
+     3861.752
+    ],
+    "printed_sd": 3872.88,
+    "fits": false,
+    "p_without_group_sds": 0.6115,
+    "p_printed": 0.6
+   },
+   "dep": {
+    "implied_sd": 3769.065,
+    "range": [
+     3769.06,
+     3769.071
+    ],
+    "printed_sd": 3872.8,
+    "fits": false,
+    "p_without_group_sds": 0.5244,
+    "p_printed": 0.79
+   }
+  },
+  {
+   "variable": "Age",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 10.682,
+    "range": [
+     10.676,
+     10.688
+    ],
+    "printed_sd": 10.7,
+    "fits": false,
+    "p_without_group_sds": 0.0229,
+    "p_printed": 0.024
+   },
+   "dep": {
+    "implied_sd": 11.285,
+    "range": [
+     11.279,
+     11.291
+    ],
+    "printed_sd": 10.7,
+    "fits": false,
+    "p_without_group_sds": 0.0005,
+    "p_printed": 0.01
+   }
+  },
+  {
+   "variable": "Education",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 2.803,
+    "range": [
+     2.797,
+     2.808
+    ],
+    "printed_sd": 2.8,
+    "fits": true,
+    "p_without_group_sds": 0.0289,
+    "p_printed": 0.029
+   },
+   "dep": {
+    "implied_sd": 2.708,
+    "range": [
+     2.703,
+     2.714
+    ],
+    "printed_sd": 2.8,
+    "fits": false,
+    "p_without_group_sds": 0.7919,
+    "p_printed": 0.98
+   }
+  },
+  {
+   "variable": "BMI",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 4.718,
+    "range": [
+     4.713,
+     4.723
+    ],
+    "printed_sd": 4.71,
+    "fits": true,
+    "p_without_group_sds": 0.602,
+    "p_printed": 0.6
+   },
+   "dep": {
+    "implied_sd": 4.698,
+    "range": [
+     4.693,
+     4.704
+    ],
+    "printed_sd": 4.71,
+    "fits": false,
+    "p_without_group_sds": 0.122,
+    "p_printed": 0.6
+   }
+  },
+  {
+   "variable": "Days since passing",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 18.258,
+    "range": [
+     18.253,
+     18.263
+    ],
+    "printed_sd": 18.26,
+    "fits": true,
+    "p_without_group_sds": 0.6602,
+    "p_printed": 0.67
+   },
+   "dep": {
+    "implied_sd": 18.027,
+    "range": [
+     18.022,
+     18.032
+    ],
+    "printed_sd": 18.26,
+    "fits": false,
+    "p_without_group_sds": 0.9141,
+    "p_printed": 0.9
+   }
+  },
+  {
+   "variable": "Family income",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 1.556,
+    "range": [
+     1.551,
+     1.561
+    ],
+    "printed_sd": 1.56,
+    "fits": true,
+    "p_without_group_sds": 0.8087,
+    "p_printed": 0.82
+   },
+   "dep": {
+    "implied_sd": 1.601,
+    "range": [
+     1.596,
+     1.606
+    ],
+    "printed_sd": 1.56,
+    "fits": false,
+    "p_without_group_sds": 0.6133,
+    "p_printed": 0.61
+   }
+  },
+  {
+   "variable": "Sleep quality (PSQI)",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 6.015,
+    "range": [
+     6.01,
+     6.021
+    ],
+    "printed_sd": 6.08,
+    "fits": false,
+    "p_without_group_sds": 0.1359,
+    "p_printed": 0.19
+   },
+   "dep": {
+    "implied_sd": 6.221,
+    "range": [
+     6.215,
+     6.227
+    ],
+    "printed_sd": 6.08,
+    "fits": false,
+    "p_without_group_sds": 0.0153,
+    "p_printed": 0.05
+   }
+  },
+  {
+   "variable": "Comorbidity index",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 0.909,
+    "range": [
+     0.904,
+     0.914
+    ],
+    "printed_sd": 0.94,
+    "fits": false,
+    "p_without_group_sds": 0.6878,
+    "p_printed": 0.74
+   },
+   "dep": {
+    "implied_sd": 0.915,
+    "range": [
+     0.909,
+     0.921
+    ],
+    "printed_sd": 0.94,
+    "fits": false,
+    "p_without_group_sds": 0.0725,
+    "p_printed": 0.06
+   }
+  },
+  {
+   "variable": "IL-6",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 1.362,
+    "range": [
+     1.356,
+     1.368
+    ],
+    "printed_sd": 1.37,
+    "fits": true,
+    "p_without_group_sds": 0.0117,
+    "p_printed": 0.013
+   },
+   "dep": {
+    "implied_sd": 1.35,
+    "range": [
+     1.344,
+     1.356
+    ],
+    "printed_sd": 1.36,
+    "fits": true,
+    "p_without_group_sds": 0.0442,
+    "p_printed": 0.047
+   }
+  },
+  {
+   "variable": "IL-17A",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 0.926,
+    "range": [
+     0.921,
+     0.932
+    ],
+    "printed_sd": 0.92,
+    "fits": true,
+    "p_without_group_sds": 0.1486,
+    "p_printed": 0.16
+   },
+   "dep": {
+    "implied_sd": 0.959,
+    "range": [
+     0.953,
+     0.965
+    ],
+    "printed_sd": 0.92,
+    "fits": false,
+    "p_without_group_sds": 0.0302,
+    "p_printed": 0.034
+   }
+  },
+  {
+   "variable": "IL-2",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 0.623,
+    "range": [
+     0.617,
+     0.628
+    ],
+    "printed_sd": 0.62,
+    "fits": true,
+    "p_without_group_sds": 0.5421,
+    "p_printed": 0.55
+   },
+   "dep": {
+    "implied_sd": 0.607,
+    "range": [
+     0.602,
+     0.612
+    ],
+    "printed_sd": 0.62,
+    "fits": false,
+    "p_without_group_sds": 0.6335,
+    "p_printed": 0.55
+   }
+  },
+  {
+   "variable": "TNF-a",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 1.346,
+    "range": [
+     1.34,
+     1.352
+    ],
+    "printed_sd": 1.34,
+    "fits": true,
+    "p_without_group_sds": 0.015,
+    "p_printed": 0.016
+   },
+   "dep": {
+    "implied_sd": 1.353,
+    "range": [
+     1.346,
+     1.359
+    ],
+    "printed_sd": 1.34,
+    "fits": false,
+    "p_without_group_sds": 0.0023,
+    "p_printed": 0.001
+   }
+  },
+  {
+   "variable": "IFN-g",
+   "same_sd_high": true,
+   "same_sd_low": true,
+   "grief": {
+    "implied_sd": 1.638,
+    "range": [
+     1.632,
+     1.644
+    ],
+    "printed_sd": 1.64,
+    "fits": true,
+    "p_without_group_sds": 0.0091,
+    "p_printed": 0.009
+   },
+   "dep": {
+    "implied_sd": 1.627,
+    "range": [
+     1.62,
+     1.633
+    ],
+    "printed_sd": 1.63,
+    "fits": true,
+    "p_without_group_sds": 0.0061,
+    "p_printed": 0.006
+   }
+  }
+ ]
+}

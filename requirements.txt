@@ -2,3 +2,5 @@ numpy
 matplotlib
 openpyxl
 pymupdf
+scipy
+opencv-python

@@ -12,9 +12,18 @@ Do numbers in published figures match the output of a random number generator? T
 | Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. The averages of all the dots at the three time points equal the averages the article reports, to three decimals. | [PDF](reports/neural_development_2024.pdf) |
 | Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | In each panel, one 30-number sequence fits the vertical positions of the dots across all eight days after a separate shift and scaling for each day. The two sequences come from a reconstruction of MATLAB’s `randn`. The figure alone cannot establish what the dots represent or whether the scatter was added for display. | [PDF](reports/scientific_reports_2021.pdf) |
 
-**Authors.** I emailed corresponding authors of all three papers on 27 December 2026.
+### Other checks
 
-**Sources.** Every check runs on the journal's own published file, listed below. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. AI tools assisted with the code, checks and drafting.
+These two papers were flagged for repeated content, not for generated numbers.
+
+| Paper | Result | Report |
+|---|---|---|
+| Fagundes et al., *Psychoneuroendocrinology* 2019, Table 1 | The same 99 people are split by grief and by depression, yet **24 of 26** standard deviations repeat. The grief columns fit the table's overall spreads far better than the depression columns. Recomputed without the repeated numbers, the four significant depression findings hold. | [PDF](reports/psychoneuroendocrinology_2019.pdf) |
+| Holcomb et al., *Journal of Neuroinflammation* 2025, Figs. 7 and 8 | Close-ups labelled 3 days (o2) and 35 days (g2) after injury **show the same cells**: r = 0.92, against at most 0.57 for the other 143 panel pairs. The paper's cell counts were not tested. | [PDF](reports/neuroinflammation_2025.pdf) |
+
+**Authors.** I emailed corresponding authors of the first three papers on 27 December 2026. The authors of the two papers under "Other checks" have not yet been contacted.
+
+**Sources.** The first three checks run on the journal's own published files, listed below. The other two use the table and figures on PubMed Central ([PMC6889080](https://pmc.ncbi.nlm.nih.gov/articles/PMC6889080/), [PMC12010691](https://pmc.ncbi.nlm.nih.gov/articles/PMC12010691/)). The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. [anomalies.io](https://anomalies.io) flagged the two papers under "Other checks". AI tools assisted with the code, checks and drafting.
 
 **Corrections.** If something here is wrong, please open an issue.
 
@@ -29,6 +38,8 @@ python verify_rodent.py
 python verify_hydra.py
 python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
 python verify_nature_ed7.py 41586_2019_1486_MOESM8_ESM.xlsx
+python verify_grief.py
+python verify_probiotic.py 12974_2025_3419_Fig7_HTML.jpg 12974_2025_3419_Fig8_HTML.jpg   # PubMed Central web figures
 ```
 
 | File (not redistributed here) | From | SHA-256 |

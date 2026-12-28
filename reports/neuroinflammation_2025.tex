@@ -1,0 +1,37 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad JOURNAL OF NEUROINFLAMMATION \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\begin{document}
+\topline{1 of 1}
+{\huge\bfseries One photograph,\\[3pt] two time points\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+M. Holcomb et al., \textit{Probiotic treatment induces sex-dependent neuroprotection and gut microbiome shifts after traumatic brain injury}, Journal of Neuroinflammation 22, 114 (2025). \href{https://doi.org/10.1186/s12974-025-03419-1}{\textcolor{ink}{doi:10.1186/s12974-025-03419-1}}
+
+\head{What the comparison shows}
+Figure 7 shows brain tissue 3 days after injury. Figure 8 shows it 35 days after. Each has a grid of 12 close-ups of stained cells. \textbf{Panel o2 of Figure 7 and panel g2 of Figure 8 show the same cells.} Both are labelled as probiotic-treated males, stained for TGF$\beta$. The Figure 8 copy is dimmer, slightly smaller and framed a little differently.
+
+Tissue is taken from an animal once, so one photograph cannot show both time points.
+
+\head{How it was tested}
+The middle of each Figure 8 close-up was searched for inside each Figure 7 close-up, at 31 sizes. That gives 144 pairs.
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}\toprule
+Correlation, o2 and g2 & 0.92\\ Largest of the other 143 pairs & 0.57\\ Median of the other 143 pairs & 0.36\\\bottomrule\end{tabular*}\end{center}
+
+\head{What remains open}
+The figures cannot show which label is right, or how the photograph came to be used twice. A mix-up in assembling the figures would explain it. The close-ups are examples. The bar charts beside them come from cell counts, which this check did not test.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC12010691-images.html}{\textcolor{ink}{anomalies.io}} first reported the overlap. This is a separate comparison with its own controls. It used browser captures of the PubMed Central web copies, resized to their original dimensions, so correlations may shift slightly on the files themselves. The figures are not reproduced here.
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The corresponding author has not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}
