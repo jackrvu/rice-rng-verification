@@ -1,0 +1,84 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad COMMUNICATIONS BIOLOGY \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 3}
+{\huge\bfseries Repeated decimal endings\\[3pt] in western blot source data\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+V. H. Malojirao et al., \textit{Hemin-induced transient senescence via DNA damage response: a neuroprotective mechanism against ferroptosis in intracerebral hemorrhage}, Communications Biology 8, 622 (2025). \href{https://doi.org/10.1038/s42003-025-07983-3}{\textcolor{ink}{doi:10.1038/s42003-025-07983-3}}
+
+\head{What the comparison shows}
+\textbf{Western blots.} The source data list how strong each protein band was. In 14 tables from Figures 7 and 9 and Supplementary Figure 7, the last digits depend on the row, not on the protein or the treatment. The first replicate in the sixth row ends in 15689 in \textbf{all 14 tables}.
+
+\textbf{Cell survival.} Figure 7e changes a gene. Supplementary Figure 7b adds nanoparticles. Of 20 paired readings, 3 are equal and \textbf{16 differ by an exact whole number}, such as 66.46193 and 96.46193.
+
+\medskip
+\includegraphics[width=\linewidth]{figures/hemin.pdf}
+
+{\small \textbf{First replicate, rows 2 to 6 of each table.} Row 1 is the control, set to 1. Colours mark endings that recur in the same row. The treatments in rows 2 to 5 also change from figure to figure.\par}
+
+\head{What remains open}
+\textbf{How did these endings enter the file?} Separate measurements should not share their last digits. Adding a round number to a value leaves its ending unchanged, but the file cannot show whether that happened. It also cannot show who prepared the values, how or why. The original band measurements and plate readings would settle it.
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check.}
+\newpage
+\topline{2 of 3}
+{\huge\bfseries How the comparison was made\par}
+
+\head{Counting shared endings}
+The script reads every number in the journal's file, \texttt{42003\_2025\_7983\_MOESM3\_ESM.xlsx}. It finds 265 different values with at least five decimals and compares their last five. Exact copies of a value are counted once.
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}\toprule
+Values that repeat an ending already used & 60\\ Expected if endings were random & 0.35\\ Most in 20,000 random trials & 5\\\midrule
+Cells sharing an ending, Figure 7 & 55 of 65\\ Supplementary Figure 7 & 21 of 27\\ Figure 4 & 15 of 42\\ Figure 9 & 8 of 29\\ Supplementary Figure 1 & 6 of 46\\ Figures 1 and 3 & 0 of 97\\\bottomrule\end{tabular*}\end{center}
+Figures 1 and 3 serve as a control. They come from the same file and show no shared endings.
+
+\head{Checking the rows}
+The file has 21 six-row blot tables in these three figures. Fourteen have long decimals: all ten in Figure 7, two in Figure 9c and two in Supplementary Figure 7c. The other seven have too few decimals to test. The table below counts how many of the 14 carry each ending, by row.
+\begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}\toprule
+ & Ending & Row 2 & Row 3 & Row 4 & Row 5 & Row 6\\\midrule
+Replicate 1 & 8422 & 5 & 0 & 0 & 0 & 0\\ & 8913 or 5913 & 0 & 12 & 1 & 0 & 0\\ & 8321 & 0 & 0 & 10 & 0 & 0\\ & 7561 & 0 & 0 & 0 & 5 & 0\\ & 5689 & 0 & 0 & 0 & 0 & 14\\\midrule
+Replicate 2 & 6148 & 11 & 0 & 0 & 0 & 0\\ & 4851 & 0 & 12 & 1 & 0 & 0\\ & 6732 & 0 & 0 & 10 & 0 & 0\\\bottomrule\end{tabular*}\end{center}
+The one exception, in both replicates, is a row copied whole from the row above it (next page). The endings were chosen after looking at the data, so this table describes the pattern. The random trials above are the test.
+
+The third replicate never has five decimals in these tables.
+
+\newpage
+\topline{3 of 3}
+\head{Comparing cell survival}
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
+Figure 7e, 6 hours & Supp. Figure 7b & \multicolumn{4}{c}{Fig. 7e minus Supp. Fig. 7b}\\\midrule
+HO-1 siRNA & PEG-OAC & 1 & 3 & 0 & 5\\
+Added HO-1 & DEF-OAC-PEG & 0 & $-4$ & $-1$ & $-6$\\
+Hemin & Hemin & 11.59917 & 13 & 0 & 20\\
+Hemin + HO-1 siRNA & Hemin + PEG-OAC & 20 & 20 & 15 & 30\\
+Hemin + added HO-1 & Hemin + DEF-OAC-PEG & $-30$ & $-30$ & $-34$ & $-30$\\\bottomrule\end{tabular*}\end{center}
+All 40 values have decimals. Pairing any other two rows gives no match in 80 comparisons. Neither set matches the similar experiment in Figure 9b, in 40 more. Both sets agree with the bars printed for these groups (measured for Figure 7e, by eye for Supplementary Figure 7b).
+
+The whole numbers matter. In Figure 7e, the last row is the lowest of the five. In Supplementary Figure 7b, about 30 points higher, it is the group the nanoparticle appears to protect.
+
+\head{Other mismatches}
+\textbf{Supplementary Figure 7c, HO-1.} The file gives the hemin row the same three numbers as the row above it: 0.98913, 0.994851 and 0.91. The printed hemin bar stands above 11. The file does not hold the numbers behind that bar.
+
+\textbf{Figure 7e, 12 hours.} The last three printed bars measure 76.5, 52.2 and 42.6. The averages in the file are 73.9, 49.6 and 56.1. The other six bars agree within 1 point.
+
+\textbf{Figure 1c.} Untreated values for three different proteins are the same at 4 of 7 time points in one replicate and 5 of 7 in another. A shared control could explain this if it was meant.
+
+\head{What this does not show}
+The blots were not remeasured, and I found no repeated blot images. This check does not show that the paper's conclusions are wrong. In my view, readers should treat the numbers in Figure 7 and Supplementary Figure 7 with caution until the original measurements are available.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC12006456-sheets.html}{\textcolor{ink}{anomalies.io}} first reported the cell survival values. I have not seen the blot endings or the mismatches with the printed bars reported elsewhere. The Rice chemist James Tour is a coauthor. The paper says he and three others made and supplied the nanoparticles, and credits most of the experiments to another author. AI tools assisted with the code, checks and drafting, and the results await a rerun by hand.
+
+\textbf{To repeat it,} download the source data from the journal and the article PDF from PubMed Central (links and file hashes are in the repository), then run\\ \texttt{python verify\_hemin.py 42003\_2025\_7983\_MOESM3\_ESM.xlsx PMC12006456.1.pdf}
+
+\vfill
+{\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}
