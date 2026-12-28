@@ -7,7 +7,7 @@
 \linespread{1.10}
 \pagestyle{empty}
 \newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
-\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad SCIENTIFIC REPORTS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad SCIENTIFIC REPORTS \hfill 28 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
 \begin{document}
 \topline{1 of 5}
 {\huge\bfseries A repeated pattern in the dot heights\\[3pt] of Figures 10c and 10d\par}
@@ -19,19 +19,19 @@ F. Donnarumma et al., \textit{A framework to identify structured behavioral patt
 \head{What the comparison shows}
 The two panels plot coefficient sparsity against trial duration and maze complexity, respectively. In each panel, the 30 dots for each day follow the same vertical pattern across all eight days once their location and spread are adjusted.
 
-Two sequences from a reconstruction of MATLAB's \texttt{randn} generator fit all 480 plotted heights to within $1.5\times10^{-6}$ coefficient sparsity units. The fit uses a separate offset and scale for each day in each panel. It does not predict the daily levels or the horizontal positions.
+Two sequences from a reconstruction of MATLAB's \texttt{randn} generator fit all 480 plotted heights to within $1.5\times10^{-6}$ coefficient sparsity units. The fit uses a separate offset and scale for each day in each panel.
 
 \textbf{The two panels share their centres but not their noise.} Both plot coefficient sparsity for the same eight days. For each day, one centre and one spread fit the dots in both panels. Only the random numbers differ. The dots therefore cannot be one set of 30 measured values drawn in two plots.
 
-\head{What remains open}
-\textbf{Why was the noise added?} The likeliest reason, in my view, is display: a way to show a cloud of points around each daily value. I found no mention of it in the article, its supplement or its preprints. File records show the panels were made during revision, seven months after the first preprint (page 4). They do not show who made them or why.
+\head{Why it matters, and what remains open}
+\textbf{Does it affect the conclusions?} Yes, for one of the three main results in the abstract: that the number of primitives correlates with maze complexity. The dots make that link look far stronger than the eight real daily values do. On those, it is borderline and depends on two days (page 3). The paper's one significance test also does not fit its own figure (page 5). I did not test the other two main results. Nothing here shows intent, or that the underlying recordings were made up.
 
-The dots give no basis for concluding that the authors fabricated observations or that the study's main conclusions are wrong. Page 5 covers a separate problem with the paper's one significance test.
+\textbf{Why was the noise added?} The likeliest reason, in my view, is display. I found no mention of it in the article, its supplement or its preprints. File records show the panels were made during revision, seven months after the first preprint (page 4). They do not show who made them or why.
 
 \medskip
-\includegraphics[width=\linewidth]{figures/rodent.pdf}
+\centerline{\includegraphics[width=.9\linewidth]{figures/rodent.pdf}}
 
-{\small \textbf{Comparison by day.} Circles show heights extracted from the article. Crosses show heights calculated from the fitted sequences. The horizontal axis here is the day, not the original measure.\par}
+{\small \textbf{Comparison by day.} Circles were read from the article. Crosses were calculated from the random numbers.\par}
 \newpage
 \topline{2 of 5}
 {\huge\bfseries How the comparison was made\par}
@@ -84,7 +84,7 @@ Day & 10c & 10d & 10c & 10d & Mean & Error bar\\
 
 \textbf{The scatter is not a measure of uncertainty.} The error bars in Figure 9b are 4.2 to 4.5 times the spread used for the dots. The days look more sharply separated in Figure 10 than in Figure 9b.
 
-\textbf{The daily values may still be sound.} The noise sits on top of them and says nothing against them. I found no statistical test in the article that uses these dots. The point that days 4 and 8 stand out also rests on Figures 9b, 10a and 10b.
+\textbf{The daily values were not generated, as far as I can tell.} The noise sits on top of them. I found no statistical test in the article that uses these dots. The point that days 4 and 8 stand out also rests on Figures 9b, 10a and 10b.
 
 A note in the caption saying how the dots were made, or a plot of the 30 actual values, would settle the matter.
 
