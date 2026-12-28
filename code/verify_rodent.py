@@ -64,4 +64,15 @@ for r in csv.DictReader(open(root / "data/rodent_fig10_dots.csv")):
 out["both_panels"] = dict(days=rows, max_A_gap=max(abs(r["A_c"] - r["A_d"]) for r in rows), max_B_gap=max(abs(r["B_c"] - r["B_d"]) for r in rows),
                           max_joint_resid=max(r["joint_fit_max_resid"] for r in rows), horizontal_positions_per_day=max(map(len, x.values())))
 print({k: v for k, v in out["both_panels"].items() if k != "days"})
+# The relationship plotted in Fig. 10c-d, on the eight daily averages of Fig. 9b and on the 240 generated dots
+from scipy import stats
+mean = np.array([m[d] for d in sorted(m)])
+out["eight_points"] = {}
+for p, name in (("c", "trial time"), ("d", "maze complexity")):
+    xs = np.array([next(iter(x[p, d])) for d in sorted(m)])       # position on the page; linear in the plotted value
+    r, pv = stats.pearsonr(xs, mean); rs, ps = stats.spearmanr(xs, mean); rest = [i for i in range(8) if i not in (3, 7)]
+    rd, pd = stats.pearsonr(np.repeat(xs, 30), np.concatenate([cols[p, d] for d in sorted(m)]))
+    out["eight_points"][name] = dict(pearson_r=float(r), pearson_p=float(pv), spearman_r=float(rs), spearman_p=float(ps), pearson_r_without_days_4_and_8=float(stats.pearsonr(xs[rest], mean[rest])[0]),
+                                     dots_pearson_r=float(rd), dots_naive_p=float(pd))
+    print("eight points,", name, {k: float(f"{v:.3g}") for k, v in out["eight_points"][name].items()})
 json.dump(out, open(root / "results/rodent.json", "w"), indent=1)
