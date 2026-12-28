@@ -1,0 +1,103 @@
+[
+ {
+  "seeds": [
+   0,
+   499
+  ],
+  "draws": 20000,
+  "series": 1181,
+  "windows": 1472,
+  "planted_seed": 249,
+  "matches": {
+   "PMC7801653.1.pdf page 12 | MATLAB randn | seed 0": 4,
+   "planted control | NumPy default_rng normal | seed 249": 2
+  },
+  "best_r_among_non_matches": {
+   "MATLAB rand": 0.9936858415603638,
+   "MATLAB randn": 0.9918227791786194,
+   "NumPy RandomState randn": 0.9942898154258728,
+   "NumPy default_rng random": 0.99715656042099,
+   "NumPy default_rng normal": 0.9923367500305176
+  }
+ },
+ {
+  "seeds": [
+   500,
+   1000
+  ],
+  "draws": 20000,
+  "series": 1181,
+  "windows": 1472,
+  "planted_seed": 750,
+  "matches": {
+   "planted control | NumPy default_rng normal | seed 750": 2
+  },
+  "best_r_among_non_matches": {
+   "MATLAB rand": 0.9964286684989929,
+   "MATLAB randn": 0.9931311011314392,
+   "NumPy RandomState randn": 0.9915531277656555,
+   "NumPy default_rng random": 0.9932393431663513,
+   "NumPy default_rng normal": 0.9905414581298828
+  }
+ },
+ {
+  "seeds": [
+   1001,
+   1700
+  ],
+  "draws": 20000,
+  "series": 1181,
+  "windows": 1472,
+  "planted_seed": 1350,
+  "matches": {
+   "planted control | NumPy default_rng normal | seed 1350": 2
+  },
+  "best_r_among_non_matches": {
+   "MATLAB rand": 0.99262934923172,
+   "MATLAB randn": 0.993868887424469,
+   "NumPy RandomState randn": 0.9941341876983643,
+   "NumPy default_rng random": 0.9957218766212463,
+   "NumPy default_rng normal": 0.9920383095741272
+  }
+ },
+ {
+  "seeds": [
+   1701,
+   2500
+  ],
+  "draws": 20000,
+  "series": 1181,
+  "windows": 1472,
+  "planted_seed": 2100,
+  "matches": {
+   "planted control | NumPy default_rng normal | seed 2100": 2
+  },
+  "best_r_among_non_matches": {
+   "MATLAB rand": 0.9932703375816345,
+   "MATLAB randn": 0.9924960136413574,
+   "NumPy RandomState randn": 0.9931936860084534,
+   "NumPy default_rng random": 0.9981735348701477,
+   "NumPy default_rng normal": 0.9923034310340881
+  }
+ },
+ {
+  "seeds": [
+   12345,
+   12345
+  ],
+  "draws": 20000,
+  "series": 1181,
+  "windows": 1472,
+  "planted_seed": 12345,
+  "matches": {
+   "planted control | NumPy default_rng normal | seed 12345": 2
+  },
+  "best_r_among_non_matches": {
+   "MATLAB rand": 0.9847407341003418,
+   "MATLAB randn": 0.9788597226142883,
+   "NumPy RandomState randn": 0.9800772666931152,
+   "NumPy default_rng random": 0.9703288078308105,
+   "NumPy default_rng normal": 0.9673791527748108
+  }
+ }
+]

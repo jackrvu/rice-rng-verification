@@ -88,6 +88,16 @@ Day & 10c & 10d & 10c & 10d & Mean & Error bar\\
 
 A note in the caption saying how the dots were made, or a plot of the 30 actual values, would settle the matter.
 
+\head{What the eight real points show}
+The paper's abstract says the number of primitives correlates with independent measures of maze complexity. The article prints no correlation value. The values below come from the eight daily averages in Figure 9b. A negative value is the direction the paper claims: fewer primitives on simpler, faster days.
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+Sparsity against & Trial time & Maze complexity\\\midrule
+Correlation, 8 days (Pearson $r$, $p$) & $-0.67$, 0.068 & $-0.71$, 0.047\\
+Rank correlation, 8 days (Spearman $r$, $p$) & $-0.43$, 0.29 & $-0.31$, 0.46\\
+Pearson $r$ without days 4 and 8 & $+0.18$ & $+0.48$\\\midrule
+All 240 dots, treated as if real ($p$) & $10^{-29}$ & $10^{-33}$\\\bottomrule\end{tabular*}\end{center}
+\textbf{The pattern rests on two days.} Without days 4 and 8, it does not hold. The generated dots make eight points look like far stronger evidence than they are. The supplement says the correlation also holds in two other rats, but it does not show their complexity values.
+
 \head{How Figure 9b relates to the result}
 Across eight days, the fitted offsets for Figure 10c correlate closely with the daily values read from Figure 9b ($r=0.9993$). The offsets are approximately 0.016 to 0.022 units higher. The reason for that difference is unclear. Figure 9b served only as a comparison. The sequence search covered Figures 10c and 10d alone.
 
@@ -127,7 +137,7 @@ The paper reports one significance test. It says one rat's coefficient sparsity 
 \begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
 Read from Figure 12 & Minutes 5--10 & Minutes 15--20\\\midrule
 Mean & 0.2633 & 0.2880\\ Standard error & 0.0105 & 0.0101\\\bottomrule\end{tabular*}\end{center}
-With 80 values in two groups, these numbers give \textbf{at most $F=2.88$, or $p=0.094$}, however the 80 values are split. Significance at 0.05 needs 3.96. The first preprint shows the same averages and bars but reports no test. Either the bars are not standard errors, or the test used other values, or the reported result is wrong. The figure alone cannot say which.
+With 80 values in two groups, these numbers give \textbf{at most $F=2.88$, or $p=0.094$}, however the 80 values are split. Significance at 0.05 needs 3.96. The first preprint shows the same averages and bars but reports no test. Either the bars are not standard errors, or the test used other values, or the reported result is wrong. The figure alone cannot say which. Jack Vu checked the calculation by hand.
 
 \head{Trial times differ from the supplement}
 Figure 10a gives the average time per trial. Supplementary Figure S3 plots every trial. On five of the eight days, the average of those trials is about 7 to 9 seconds longer than the reported one.
@@ -139,10 +149,10 @@ Median of trials in S3 (s) & 33.3 & 33.3 & 37.8 & 25.9 & 41.5 & 31.1 & 31.9 & 25
 I found no rule for leaving out trials that would explain this. A few very long trials pull the averages up. By the median, days 4 and 8 are still the shortest, as the paper says.
 
 \head{No other generated numbers were found}
-Every series of 12 or more points drawn as vector graphics was compared with the first 60,000 values of MATLAB's default \texttt{rand} and \texttt{randn}. This covered the article, the supplement and both preprints. Only Figures 10c and 10d matched ($r>0.9995$). The best match anywhere else was 0.989. This search would miss other seeds, other generators, reordered points and images.
+Every series of 12 or more points drawn as vector graphics in the article, the supplement and both preprints was compared with random numbers from \textbf{seeds 0 to 2500 and 12345}. The search covered MATLAB's \texttt{rand} and \texttt{randn} and three generators in Python's NumPy. Only Figures 10c and 10d matched ($r>0.9995$), at MATLAB's default seed. A planted test series was found every time. The search samples each series and the first 20,000 draws. It would miss other seeds and generators, reordered points and images.
 
 \head{Sources and scope}
-The Metascience Observatory previously flagged the figure. The panel comparison, its meaning, and pages 4 and 5 were added after the authors were contacted. This check used the published PDF, its supplement and both preprints. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+The Metascience Observatory previously flagged the figure. The panel comparison, its meaning, and pages 4 and 5 were added after the authors were contacted. The check used the published PDF, its supplement and both preprints, not the authors' data or code. On 27 December 2026, Crossref listed no correction. PubPeer was not checked. AI tools assisted with the code, checks and drafting.
 
 \vfill
 {\small\color{ink}\textbf{Author contact.} Giovanni Pezzulo and Caleb Kemere were contacted on 27 December 2026 about the figure.}

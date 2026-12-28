@@ -311,5 +311,25 @@
   "max_B_gap": 2.186422052210396e-07,
   "max_joint_resid": 1.6329286512727428e-06,
   "horizontal_positions_per_day": 1
+ },
+ "eight_points": {
+  "trial time": {
+   "pearson_r": -0.671246609098228,
+   "pearson_p": 0.06836631725039487,
+   "spearman_r": -0.4285714285714286,
+   "spearman_p": 0.2894032248467901,
+   "pearson_r_without_days_4_and_8": 0.18303178599643866,
+   "dots_pearson_r": -0.6440893339311224,
+   "dots_naive_p": 1.608556838975039e-29
+  },
+  "maze complexity": {
+   "pearson_r": -0.7138760186725936,
+   "pearson_p": 0.04671273878173194,
+   "spearman_r": -0.30952380952380953,
+   "spearman_p": 0.4556448907375822,
+   "pearson_r_without_days_4_and_8": 0.48352178086522046,
+   "dots_pearson_r": -0.6759052327164508,
+   "dots_naive_p": 2.1718988676378156e-33
+  }
  }
 }
