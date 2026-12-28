@@ -9,7 +9,7 @@ Do numbers in published figures match the output of a random number generator? T
 | Paper | Result | Report |
 |---|---|---|
 | Zhou et al., *Nature* 2019, Ext. Data Figs. 2a and 7 | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. In Fig. 7's data, the 24- and 48-second sheets are identical; no generator match was found in that file. | [PDF](reports/nature_2019.pdf) |
-| Escobar et al., *Neural Development* 2024, Fig. 3e and Supp. Figs. 1, 3 | **At least 1,044 of 1,405** plotted correlations match MATLAB `rand`. That includes **all 178 values for pairs of ec5 neurons**, the paper's key group; 30 of those are higher than the random number in their place, many by round amounts. The averages in the text include the generated values. In Supp. Fig. 1, **all three columns for Hydra 5 repeat other animals' values**, some moved by whole steps. | [PDF](reports/neural_development_2024.pdf) |
+| Escobar et al., *Neural Development* 2024, Fig. 3e and Supp. Figs. 1, 3 | **At least 1,044 of 1,405** plotted correlations match MATLAB `rand`. That includes **all 178 values for pairs of ec5 neurons**, the paper's key group; 30 of those are higher than the random number in their place, many by round amounts. The averages in the text include the generated values. In Supp. Fig. 1, **all three columns for Hydra 5 repeat other animals' values**, some moved by whole steps. Both were already in the 2023 preprint. | [PDF](reports/neural_development_2024.pdf) |
 | Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The dots' heights are **one daily value plus numbers from MATLAB's `randn`**, reused across all eight days in each panel. For each day, both panels share the same centre and spread but use different random numbers, so the dots cannot be one set of 30 measured values. The article does not mention added noise. Preprint files show the panels were added during revision, in October 2020. The files do not show why the noise was added. It **makes one of the paper's three main results look far stronger than it is**. On the eight real daily values, the link with maze complexity is borderline (*r* = -0.71, *p* = 0.047) and depends on two days. Separately, the paper's one significance test (*F* = 4.197, *p* < 0.05) does not fit its own Figure 12, which gives *F* of at most 2.88 (*p* = 0.094). | [PDF](reports/scientific_reports_2021.pdf) |
 
 ### Other checks
@@ -51,6 +51,7 @@ python check_rodent_rest.py ARTICLE.pdf SUPPLEMENT.pdf PREPRINT_V1.pdf PREPRINT_
 python scan_rodent_seeds.py 0 499 ARTICLE.pdf SUPPLEMENT.pdf PREPRINT_V1.pdf PREPRINT_V2.pdf   # other seeds and generators; needs gcc
 python verify_hydra.py
 python verify_hydra_more.py 13064_2024_194_MOESM2_ESM.pdf   # Additional file 2 of the article
+python verify_hydra_preprint.py PREPRINT.pdf   # https://doi.org/10.1101/2023.03.19.533365
 python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
 python verify_nature_ed7.py 41586_2019_1486_MOESM8_ESM.xlsx
 python verify_hemin.py 42003_2025_7983_MOESM3_ESM.xlsx PMC12006456.1.pdf   # source data, then article PDF

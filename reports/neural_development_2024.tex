@@ -29,7 +29,7 @@ The paper asks when regrowing neurons start firing together. Its main evidence i
 \head{What it affects, and what remains open}
 \textbf{Does it affect the conclusions?} Yes. The paper reports that synchrony between ec5 neurons rose significantly after they appeared. In Figure 3e, that comparison rests only on generated numbers. About 100 values at each time point do not match the generator. Those alone also rise, from 0.23 to 0.31 to 0.68, so the effect may be real. But I cannot tell how those values were obtained, and none is labelled as an ec5 pair.
 
-\textbf{How did this happen?} The files do not show who made these values, or why. I found no statement in the article that any plotted value was simulated. The article says no datasets were generated or analysed during the study. The original recordings and tracked traces could settle it.
+\textbf{How did this happen?} The files do not show who made these values, or why. They were already in the 2023 preprint (page 3). I found no statement in the article that any plotted value was simulated. The article says no datasets were generated or analysed during the study. The original recordings and tracked traces could settle it.
 
 \centerline{\includegraphics[width=.94\linewidth]{figures/hydra_ec5.pdf}}
 {\small \textbf{All 50 ec5 pairs at initial-ec5, in file order.} Crosses: consecutive random numbers. Circles: plotted values.\par}
@@ -73,8 +73,10 @@ Dot 1 pairs with the first draw, dot 2 with the next, and so on, with none left 
 \head{The significance labels}
 The paper's test, run on the plotted dots, gives the same labels as Figure 3e. The two starred results have $p<0.001$ and the three marked ``n.s.'' have $p=0.098$, 0.83 and 0.26. One of the starred results compares the two ec5 groups, so it compares random numbers with random numbers.
 
-\head{The preprint}
-A \href{https://doi.org/10.1101/2023.03.19.533365}{\textcolor{ink}{preprint}} from March 2023 also describes five animals. It gives averages of 0.172, 0.239 and 0.609 and uses a different test. I have not compared its figures.
+\head{The preprint already had them}
+A \href{https://doi.org/10.1101/2023.03.19.533365}{\textcolor{ink}{preprint}} was posted on 21 March 2023, 18 months before the article. Its Figure 3e already holds generated values. All 178 published ec5 values are there, \textbf{in the same order, including the 30 that were raised}. A blind search finds runs of the same random sequence in all five groups, and none with 10 other seeds. The first 100 or so dots before and at the appearance of ec5 neurons again do not match. Its middle period has 364 dots, exactly the number of possible pairs.
+
+Its Supplemental Figure 1 is an image, but shows the same columns for Hydra 5. So neither problem began during the journal's review. The preprint's text gives averages of 0.172, 0.239 and 0.609. Its own dots average 0.193, 0.246 and 0.620.
 \vfill
 {\small\color{ink}\textbf{Author contact.} Jacob Robinson was contacted on 27 December 2026 about the random numbers. The findings on pages 3 and 4 were added after that.}
 \newpage
