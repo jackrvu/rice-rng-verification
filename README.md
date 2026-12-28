@@ -10,7 +10,7 @@ Do numbers in published figures match the output of a random number generator? T
 |---|---|---|
 | Zhou et al., *Nature* 2019, Ext. Data Figs. 2a and 7 | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. In Fig. 7's data, the 24- and 48-second sheets are identical; no generator match was found in that file. | [PDF](reports/nature_2019.pdf) |
 | Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. The averages of all the dots at the three time points equal the averages the article reports, to three decimals. | [PDF](reports/neural_development_2024.pdf) |
-| Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | In each panel, one 30-number sequence fits the vertical positions of the dots across all eight days after a separate shift and scaling for each day. The two sequences come from a reconstruction of MATLAB’s `randn`. The figure alone cannot establish what the dots represent or whether the scatter was added for display. | [PDF](reports/scientific_reports_2021.pdf) |
+| Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The dots' heights are **one daily value plus numbers from MATLAB's `randn`**, reused across all eight days in each panel. For each day, both panels share the same centre and spread but use different random numbers, so the dots cannot be one set of 30 measured values. The article does not mention added noise. It may have been added for display, and the daily values may still be sound. | [PDF](reports/scientific_reports_2021.pdf) |
 
 ### Another check
 
