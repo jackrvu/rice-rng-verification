@@ -7,33 +7,34 @@
 \linespread{1.10}
 \pagestyle{empty}
 \newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
-\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad NEURAL DEVELOPMENT \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}FIGURE ANALYSIS \quad / \quad NEURAL DEVELOPMENT \hfill 28 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
 \begin{document}
-\topline{1 of 2}
-{\huge\bfseries A number sequence in the dot heights\\[3pt] of Supplemental Figure 3\par}
+\topline{1 of 4}
+{\huge\bfseries Random numbers and repeated values\\[3pt] in a Hydra regeneration study\par}
 \textbf{Analysis by Jack Vu}, Rice University
 
 A. Escobar et al., \textit{Terminal differentiation precedes functional circuit integration in the peduncle neurons in regenerating Hydra vulgaris}, Neural Development 19, 18 (2024). \href{https://doi.org/10.1186/s13064-024-00194-2}{\textcolor{ink}{doi:10.1186/s13064-024-00194-2}}
 
 \head{What the comparison shows}
-The figure plots 1,405 correlation coefficients in seven boxes. Of these, 1,044 match a reconstruction of MATLAB's \texttt{rand} sequence, in order, to within $1.5\times10^{-5}$, once the sequence is scaled and shifted by round constants.
+The paper asks when regrowing neurons start firing together. Its main evidence is a plot of 1,405 correlations between pairs of neurons, shown in Figure 3e and again in Supplemental Figure 3.
 
-The same test on 200 other sequences matched 21.5 values on average and 33 at most. A few of the 1,044 matches may therefore be coincidental. No match was found for the other 361 values.
+\textbf{Most of the plotted values are random numbers.} At least 1,044 of the 1,405 match MATLAB's \texttt{rand} sequence, in order, after scaling by round constants. The same test on 200 other seeds matched 33 at most.
 
-\textbf{The averages in the paper's text equal the averages of these dots.} The Results section reports mean correlations of 0.194, 0.249 and 0.625 for the three time points. The mean of every plotted dot in each period, including the matching ones, gives the same three numbers at three decimal places.
+\textbf{The key group is entirely generated.} The paper is about ec5 neurons, marked by tdTomato. All 178 values for pairs of ec5 neurons line up one for one with consecutive random numbers. Of these, 148 are equal and 30 are higher, many by round amounts such as 0.2 or 0.3 (page 3).
 
-\head{What remains open}
-\textbf{How were the plotted values produced?} The article describes Pearson correlations between neurons. I found no statement in it that any plotted value was simulated. The published file cannot show how the plot was made. The averages link the plotted values to numbers the paper reports. They do not show whether the averages were calculated from these values, or the values were made to fit averages found another way.
+\textbf{One animal shows other animals' values.} In Supplemental Figure 1, all three columns for Hydra 5 repeat the values of Hydra 2 or Hydra 4, some moved up or down by whole steps (page 4).
 
-This comparison alone does not establish that the authors fabricated observations, that the underlying recordings are unreliable, or that the study's conclusions are wrong. The original recordings could settle it.
+\textbf{The paper's averages include the generated values.} The three mean correlations in its text, 0.194, 0.249 and 0.625, equal the means of all the plotted dots.
 
-\begin{center}\includegraphics[width=.86\linewidth]{figures/hydra.pdf}\end{center}
+\head{What it affects, and what remains open}
+\textbf{Does it affect the conclusions?} Yes. The paper reports that synchrony between ec5 neurons rose significantly after they appeared. In Figure 3e, that comparison rests only on generated numbers. About 100 values at each time point do not match the generator. Those alone also rise, from 0.23 to 0.31 to 0.68, so the effect may be real. But I cannot tell how those values were obtained, and none is labelled as an ec5 pair.
 
-{\small \textbf{Part of the first box.} Circles show heights extracted from the figure. Crosses show heights calculated from the sequence. A circle without a cross on it is a value that did not match.\par}
-\vfill
-{\small\color{ink}\textbf{Author contact.} Jacob Robinson was contacted on 27 December 2026 about the figure.}
+\textbf{How did this happen?} The files do not show who made these values, or why. I found no statement in the article that any plotted value was simulated. The article says no datasets were generated or analysed during the study. The original recordings and tracked traces could settle it.
+
+\centerline{\includegraphics[width=.94\linewidth]{figures/hydra_ec5.pdf}}
+{\small \textbf{All 50 ec5 pairs at initial-ec5, in file order.} Crosses: consecutive random numbers. Circles: plotted values.\par}
 \newpage
-\topline{2 of 2}
+\topline{2 of 4}
 {\huge\bfseries How the comparison was made\par}
 
 \head{Extracting the plotted values}
@@ -51,10 +52,52 @@ The match cannot identify the software used to prepare the original figure.
 \head{Comparing the averages}
 \begin{center}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule Time point & Dots & Matched & Mean of all dots & Mean in the paper\\\midrule
 Pre-ec5 & 307 & 184 & 0.193957 & 0.194\\ Initial-ec5 & 376 & 257 & 0.249085 & 0.249\\ Post-ec5 & 722 & 603 & 0.625294 & 0.625\\\bottomrule\end{tabular*}\end{center}
-The standard errors do not agree. The paper gives 0.07, 0.07 and 0.04. Treating each dot as one observation gives 0.007, 0.007 and 0.004. The paper may have calculated them differently, for example by animal.
+The standard errors differ by a factor of ten. The paper gives 0.07, 0.07 and 0.04. The plotted dots give 0.0075, 0.0067 and 0.0038. That fits a misplaced decimal point in figures calculated from these dots.
+
+\newpage
+\topline{3 of 4}
+{\huge\bfseries Where the generated values sit\par}
+\head{Every time point starts with about 100 other values}
+The supplementary file keeps the order in which the dots were drawn. In each period, the dots drawn first do not match the generator. Many equal the dots for single animals in Supplemental Figure 1, which shows 20 or fewer per animal. The rest of the dots follow, and nearly all of those match.
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+ & Drawn first & Mean & Drawn after & Mean\\\midrule
+Pre-ec5 & 101 & 0.234 & 206 & 0.175\\ Initial-ec5 & 101 & 0.310 & 275 & 0.227\\ Post-ec5 & 89 & 0.679 & 633 & 0.618\\\bottomrule\end{tabular*}\end{center}
+\textbf{The added dots bring the total to every possible pair.} Supplemental Figure 1 gives the number of neurons tracked in each animal. Pairing every neuron with every other in the same animal gives 307 pairs before ec5 neurons appear and 722 after. The figure plots exactly 307 and 722. For the middle period, the count is 364 pairs against 376 dots.
+
+\head{The ec5 pairs}
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}\toprule
+tdTomato$^+$ pairs & Dots & Equal & Higher & Draws and scale\\\midrule
+Initial-ec5 & 50 & 45 & 5 & 2198--2247, $0.1+0.3u$\\ Post-ec5 & 128 & 103 & 25 & 2298--2425, $0.5+0.25u$\\\bottomrule\end{tabular*}\end{center}
+Dot 1 pairs with the first draw, dot 2 with the next, and so on, with none left over. The 30 that differ are \textbf{all higher} than the draw in their place. The five in the first box are higher by exactly 0.20, 0.30, 0.25, 0.12 and 0.40. In the second box, 15 of 25 differ by an exact two-decimal amount. This fits values that were raised after they were generated.
+
+\head{The significance labels}
+The paper's test, run on the plotted dots, gives the same labels as Figure 3e. The two starred results have $p<0.001$ and the three marked ``n.s.'' have $p=0.098$, 0.83 and 0.26. One of the starred results compares the two ec5 groups, so it compares random numbers with random numbers.
+
+\head{The preprint}
+A \href{https://doi.org/10.1101/2023.03.19.533365}{\textcolor{ink}{preprint}} from March 2023 also describes five animals. It gives averages of 0.172, 0.239 and 0.609 and uses a different test. I have not compared its figures.
+\vfill
+{\small\color{ink}\textbf{Author contact.} Jacob Robinson was contacted on 27 December 2026 about the random numbers. The findings on pages 3 and 4 were added after that.}
+\newpage
+\topline{4 of 4}
+{\huge\bfseries Repeated values between animals\par}
+\head{Hydra 5}
+Supplemental Figure 1 plots up to 20 correlations for five animals at three time points. I compared every pair of columns.
+\begin{center}\includegraphics[width=.86\linewidth]{figures/hydra_copies.pdf}\end{center}
+{\small \textbf{All three Hydra 5 columns.} Blue lines join equal values. Red lines join values that differ by whole steps of 1.5 points on the page.\par}
+
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}\toprule
+Column & Same as & Equal & Moved by whole steps\\\midrule
+Hydra 5, pre-ec5 & Hydra 2, pre-ec5 & 17 of 20 & 3 of 20\\ Hydra 5, initial-ec5 & Hydra 4, pre-ec5 & 19 of 19 & 0\\ Hydra 5, post-ec5 & Hydra 4, initial-ec5 & 4 of 20 & 16 of 20\\\bottomrule\end{tabular*}\end{center}
+Equal means equal to about 0.00002. As a control, one column in each pair was shifted at random 100 times. No more than 3 dots then lined up in any of these three pairs.
+
+\textbf{The moves look like edits to the drawing.} The 16 dots in the last row are all exactly 3.0 points higher on the page. The three in the first row are 1.5, 3.0 and 4.5 points lower. The file was saved from Inkscape, a drawing program. Its default arrow-key step is 2 pixels, or 1.5 points. All 296 dots are also spaced sideways in whole steps of 1.5 points. Sideways moves only stop overlaps. Vertical moves change the value.
+
+\textbf{Other columns share values too.} Ten of 20 are equal between Hydra 1 and Hydra 2 at initial-ec5, and 7 between Hydra 1 and Hydra 4 at pre-ec5.
+
+In Supplemental Figure 3, the first dots in the pre-ec5 box follow Hydra 1, 2, 3 and 4 in order. The next 20 or so match no animal shown. They may be Hydra 5's own values. If so, the Hydra 5 columns could be a mistake in putting the figure together. That would not explain the moved dots.
 
 \head{Sources and scope}
-The Metascience Observatory previously flagged the figure, and the ten settings are theirs. This check covered Supplemental Figure 3 and the three averages only. The analysis did not examine the authors' underlying data or plotting code. AI tools assisted with the code, checks and drafting.
+The Metascience Observatory first flagged the random numbers. The ten settings on page 2 are theirs, and they also noted that some dots differ from a draw by a round amount. I have not seen the rest of pages 3 and 4 reported elsewhere, but did not check PubPeer. This check used the published files, not the recordings or code. AI tools assisted with the code, checks and drafting.
 
 {\small\color{ink}\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
 \end{document}

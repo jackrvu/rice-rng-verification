@@ -9,7 +9,7 @@ Do numbers in published figures match the output of a random number generator? T
 | Paper | Result | Report |
 |---|---|---|
 | Zhou et al., *Nature* 2019, Ext. Data Figs. 2a and 7 | **All 1,920** resistance values below 37 K match MATLAB `randn` output to all 8 decimals. Their temperatures equal readings from the 300 K end of the same column, minus 263 K. In Fig. 7's data, the 24- and 48-second sheets are identical; no generator match was found in that file. | [PDF](reports/nature_2019.pdf) |
-| Escobar et al., *Neural Development* 2024, Supp. Fig. 3 | **1,044 of 1,405** plotted values match rescaled MATLAB `rand` output. 200 other seeds: 21.5 on average, 33 at most. The averages of all the dots at the three time points equal the averages the article reports, to three decimals. | [PDF](reports/neural_development_2024.pdf) |
+| Escobar et al., *Neural Development* 2024, Fig. 3e and Supp. Figs. 1, 3 | **At least 1,044 of 1,405** plotted correlations match MATLAB `rand`. That includes **all 178 values for pairs of ec5 neurons**, the paper's key group; 30 of those are higher than the random number in their place, many by round amounts. The averages in the text include the generated values. In Supp. Fig. 1, **all three columns for Hydra 5 repeat other animals' values**, some moved by whole steps. | [PDF](reports/neural_development_2024.pdf) |
 | Donnarumma et al., *Scientific Reports* 2021, Fig. 10c-d | The dots' heights are **one daily value plus numbers from MATLAB's `randn`**, reused across all eight days in each panel. For each day, both panels share the same centre and spread but use different random numbers, so the dots cannot be one set of 30 measured values. The article does not mention added noise. Preprint files show the panels were added during revision, in October 2020. The files do not show why the noise was added. It **makes one of the paper's three main results look far stronger than it is**. On the eight real daily values, the link with maze complexity is borderline (*r* = -0.71, *p* = 0.047) and depends on two days. Separately, the paper's one significance test (*F* = 4.197, *p* < 0.05) does not fit its own Figure 12, which gives *F* of at most 2.88 (*p* = 0.094). | [PDF](reports/scientific_reports_2021.pdf) |
 
 ### Other checks
@@ -50,6 +50,7 @@ python trace_rodent.py PREPRINT_V1.pdf PREPRINT_V2.pdf   # both from https://doi
 python check_rodent_rest.py ARTICLE.pdf SUPPLEMENT.pdf PREPRINT_V1.pdf PREPRINT_V2.pdf   # a few minutes
 python scan_rodent_seeds.py 0 499 ARTICLE.pdf SUPPLEMENT.pdf PREPRINT_V1.pdf PREPRINT_V2.pdf   # other seeds and generators; needs gcc
 python verify_hydra.py
+python verify_hydra_more.py 13064_2024_194_MOESM2_ESM.pdf   # Additional file 2 of the article
 python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
 python verify_nature_ed7.py 41586_2019_1486_MOESM8_ESM.xlsx
 python verify_hemin.py 42003_2025_7983_MOESM3_ESM.xlsx PMC12006456.1.pdf   # source data, then article PDF
@@ -64,6 +65,7 @@ python verify_sheets.py DIR     # DIR holds the workbooks named in the script
 | `41586_2019_1486_MOESM4_ESM.xlsx` | [Nature article](https://doi.org/10.1038/s41586-019-1486-7) | `2305a6c60b5b18874aeb3af4c0ae698df286268ddaa25b5fb99eea16362e9160` |
 | `41586_2019_1486_MOESM8_ESM.xlsx` | [Nature article](https://doi.org/10.1038/s41586-019-1486-7) | `8ca5b96598bb7a0f4e179f7878420ddf172d21eec2ea075fdaded75646a28f38` |
 | `13064_2024_194_MOESM4_ESM.pdf` | [Neural Development article](https://doi.org/10.1186/s13064-024-00194-2) | `896e8bac52183de586e857d2c616614b35e1c436c7d18ec6c8d3fa08538dc297` |
+| `13064_2024_194_MOESM2_ESM.pdf` | [Neural Development article](https://doi.org/10.1186/s13064-024-00194-2) | `66d105029d0f4a6fdbe4ef6566a7dc318d639c86b07c1c1c8de342ca71d1649e` |
 | Article PDF | [Scientific Reports article](https://doi.org/10.1038/s41598-020-79744-7) | `88351a4b6318b1be3eaea68df18d308fad14670a288dc67566cafaabeeae822f` |
 | `42003_2025_7983_MOESM3_ESM.xlsx` | [Communications Biology article](https://doi.org/10.1038/s42003-025-07983-3) | `1ac3d5feba81c8a8af1254091209cd363312adb63db0802eceef78f3ed20e8a3` |
 | `PMC12006456.1.pdf` | [PubMed Central open data](https://pmc-oa-opendata.s3.amazonaws.com/PMC12006456.1/PMC12006456.1.pdf) | `03b51171fc28f4b68ae2c38d926c6f56c272de6d051b83e0d8c80ee42b12e4f0` |
