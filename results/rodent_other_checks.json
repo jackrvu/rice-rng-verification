@@ -1,0 +1,103 @@
+{
+ "figure12": {
+  "means": [
+   0.26329837206415596,
+   0.28797278522390257
+  ],
+  "standard_errors": [
+   0.010478967547801836,
+   0.01007846440622256
+  ],
+  "reported_F": 4.197,
+  "reported_p": 0.043859244995246856,
+  "F_equal_groups": 2.880189950286307,
+  "largest_F_any_split_of_80": 2.8822272827398785,
+  "p_at_largest_F": 0.09354866105355801,
+  "F_needed_for_p_05": 3.9634720513961,
+  "tests_with_p_in_article": 2
+ },
+ "trial_times": [
+  {
+   "day": 1,
+   "trials": 37,
+   "mean_S3": 38.51168322671891,
+   "median_S3": 33.26822449873802,
+   "reported_10a": 36.95216638009377
+  },
+  {
+   "day": 2,
+   "trials": 58,
+   "mean_S3": 36.735677167717,
+   "median_S3": 33.31153382364124,
+   "reported_10a": 35.89511001431241
+  },
+  {
+   "day": 3,
+   "trials": 48,
+   "mean_S3": 42.42302331423611,
+   "median_S3": 37.773042271779715,
+   "reported_10a": 35.10977414853411
+  },
+  {
+   "day": 4,
+   "trials": 57,
+   "mean_S3": 35.91213245927162,
+   "median_S3": 25.878656336273018,
+   "reported_10a": 27.709890197530257
+  },
+  {
+   "day": 5,
+   "trials": 50,
+   "mean_S3": 47.173904055598534,
+   "median_S3": 41.48225521286903,
+   "reported_10a": 38.11748680741327
+  },
+  {
+   "day": 6,
+   "trials": 65,
+   "mean_S3": 35.78784295123781,
+   "median_S3": 31.105320800296777,
+   "reported_10a": 28.927330716755485
+  },
+  {
+   "day": 7,
+   "trials": 73,
+   "mean_S3": 32.411865422593245,
+   "median_S3": 31.913624406428315,
+   "reported_10a": 32.94530856866183
+  },
+  {
+   "day": 8,
+   "trials": 63,
+   "mean_S3": 31.671960431000944,
+   "median_S3": 25.361053800983974,
+   "reported_10a": 24.392148635155504
+  }
+ ],
+ "scan": {
+  "PMC7801653.1.pdf": {
+   "windows": 55885,
+   "matches": {
+    "page 12, randn, y": 56
+   },
+   "best_r_among_non_matches": 0.9854620695114136
+  },
+  "41598_2020_79744_MOESM1_ESM.pdf": {
+   "windows": 350,
+   "matches": {},
+   "best_r_among_non_matches": 0.9876423478126526
+  },
+  "preprint_v1.pdf": {
+   "windows": 7438,
+   "matches": {},
+   "best_r_among_non_matches": 0.9885129928588867
+  },
+  "preprint_v2.pdf": {
+   "windows": 53325,
+   "matches": {
+    "page 13, randn, y": 56
+   },
+   "best_r_among_non_matches": 0.9883601665496826
+  }
+ }
+}
