@@ -14,16 +14,27 @@ Do numbers in published figures match the output of a random number generator? T
 
 ### Other checks
 
-These two papers were flagged for repeated content, not for generated numbers.
+These papers with Rice University authors were flagged elsewhere for repeated or inconsistent content, not for generated numbers. **Most of these could be slips in preparing files or figures.** None shows that a paper's conclusions are wrong. Each report says what was not tested. Rice authors are co-authors on many of them, not always the lead.
 
 | Paper | Result | Report |
 |---|---|---|
-| Fagundes et al., *Psychoneuroendocrinology* 2019, Table 1 | The same 99 people are split by grief and by depression, yet **24 of 26** standard deviations repeat. The grief columns fit the table's overall spreads far better than the depression columns. Recomputed without the repeated numbers, the four significant depression findings hold. | [PDF](reports/psychoneuroendocrinology_2019.pdf) |
-| Holcomb et al., *Journal of Neuroinflammation* 2025, Figs. 7 and 8 | Close-ups labelled 3 days (o2) and 35 days (g2) after injury **show the same cells**: r = 0.92, against at most 0.57 for the other 143 panel pairs. The paper's cell counts were not tested. | [PDF](reports/neuroinflammation_2025.pdf) |
+| Malojirao et al., *Communications Biology* 2025, Figs. 4, 7, 9, S7 | Band strengths for **different proteins and experiments share five-digit endings**: 60 repeats among 265 values, against at most 3 in 2,000 simulations. Of 16 cell survival values shared with another experiment's layout, 2 are equal and 13 differ by a whole number. | [PDF](reports/hemin_2025.pdf) |
+| Ziojła et al., *Nature Communications* 2025, Figs. 2B-D, 3C | The source sheet for one gene comparison **holds a different one** (3,226 of 3,228 genes). The published plot looks right. Eight columns are printed twice in each knockout group. | [PDF](reports/stemcell_2025.pdf) |
+| Lee et al., *Nature Communications* 2023, Supp. Fig. 28 | Two implants' recordings **share all eight electrode readings for 118 of 241 hours**. | [PDF](reports/oxygenation_2023.pdf) |
+| Cheng et al., *Nature Communications* 2024, Fig. 3a | In the X-ray scan after treatment, **34 readings in a row appear twice**. | [PDF](reports/pfas_2024.pdf) |
+| Guo et al., *Nature Communications* 2020, Fig. 3h | In **7 of 23** sets of three, one reading equals the average of the other two. Elsewhere in the file: 2 of 1,671. | [PDF](reports/protac_2020.pdf) |
+| Stanford et al., *Science Advances* 2024, Data S8 | **Five pairs of replicates differ by an exact whole number** in one sheet. None do in the other four. | [PDF](reports/prostate_2024.pdf) |
+| Zhao et al., *Nature Communications* 2025, Tables S2-S4 | **Three rows of element values are the same in three tables**, though the membranes' spectra differ. | [PDF](reports/nanofiltration_2025.pdf) |
+| Fagundes et al., *Psychoneuroendocrinology* 2019, Table 1 | **24 of 26** standard deviations repeat across two different splits of the same people. Recomputed without them, the four significant depression findings hold. | [PDF](reports/psychoneuroendocrinology_2019.pdf) |
+| Wu et al., *Nature Communications* 2025, Supp. Fig. S7 | **Two pairs of different membranes show the same spot** (r = 0.99 and 0.88). | [PDF](reports/membranes_2025.pdf) |
+| Chen et al., *Science Advances* 2023, Supp. Figs. S5, S28 | Raw and flash-heated samples **share one photograph** (r = 1.00). It seems to belong to the raw sample. | [PDF](reports/battery_2023.pdf) |
+| Sahin et al., *Science Advances* 2025, Fig. 5C-D | The radiation-only tumour section is **the same tissue in both panels** (r = 0.93). | [PDF](reports/yttria_2025.pdf) |
+| Holcomb et al., *Journal of Neuroinflammation* 2025, Figs. 7, 8 | Close-ups labelled 3 and 35 days after injury **show the same cells** (r = 0.92). | [PDF](reports/neuroinflammation_2025.pdf) |
+| Chen et al., *Nanoscale Research Letters* 2016, Supp. Fig. S2 | Two doses **share one cell picture** (r = 1.00). | [PDF](reports/plasmonic_2016.pdf) |
 
-**Authors.** I emailed corresponding authors of the first three papers on 27 December 2026. The authors of the two papers under "Other checks" have not yet been contacted.
+**Authors.** I emailed corresponding authors of the first three papers on 27 December 2026. The authors of the papers under "Other checks" have not yet been contacted.
 
-**Sources.** The first three checks run on the journal's own published files, listed below. The other two use the table and figures on PubMed Central ([PMC6889080](https://pmc.ncbi.nlm.nih.gov/articles/PMC6889080/), [PMC12010691](https://pmc.ncbi.nlm.nih.gov/articles/PMC12010691/)). The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. [anomalies.io](https://anomalies.io) flagged the two papers under "Other checks". AI tools assisted with the code, checks and drafting.
+**Sources.** Every check runs on the paper's own published files, from the journal or from [PubMed Central's open data](https://pmc-oa-opendata.s3.amazonaws.com/). Hashes are below or in `results/`. The dot positions in `data/` were read from those files by `code/extract_dots.py`. [Blacklight](https://blacklight.science) reported the *Nature* resistance match, temperature shift and duplicated sheet, and the [Metascience Observatory](https://metascienceobservatory.org) flagged the other two figures, before these checks; the ten runs in the Hydra recipe test are the Observatory's. [anomalies.io](https://anomalies.io) and [audit.science](https://audit.science) flagged the papers under "Other checks"; each report says what is new. AI tools assisted with the code, checks and drafting.
 
 **Corrections.** If something here is wrong, please open an issue.
 
@@ -40,6 +51,8 @@ python verify_nature.py 41586_2019_1486_MOESM4_ESM.xlsx
 python verify_nature_ed7.py 41586_2019_1486_MOESM8_ESM.xlsx
 python verify_grief.py
 python verify_probiotic.py 12974_2025_3419_Fig7_HTML.jpg 12974_2025_3419_Fig8_HTML.jpg   # PubMed Central web figures
+python verify_images.py DIR     # DIR holds the PDFs named at the top of the script
+python verify_sheets.py DIR     # DIR holds the workbooks named in the script
 ```
 
 | File (not redistributed here) | From | SHA-256 |

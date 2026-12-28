@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad NATURE COMMUNICATIONS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries Two implants, half\\[3pt] the same recording\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+I. Lee et al., \textit{Electrocatalytic on-site oxygenation for transplanted cell-based-therapies}, Nature Communications 14, 7019 (2023). \href{https://doi.org/10.1038/s41467-023-42697-2}{\textcolor{ink}{doi:10.1038/s41467-023-42697-2}}
+
+\head{What the comparison shows}
+Supplementary Figure 28 plots current from implanted devices, one panel each. Every hour has readings from eight electrodes. \textbf{For 118 of 241 hours, all eight readings in panel b also appear in panel c}, to five decimals.
+
+The first 29 hours match at the same time. A further 76-hour stretch matches 47 hours apart. Both stretches begin when the voltage is set. The remaining matches are near the end.
+
+\head{How it was tested}
+Every hour in one panel was compared with every hour in the other. An hour counted when at least five of eight electrodes agreed. All 944 values in those hours agree. Panel d shares no hours with panel b or c.
+
+\head{What remains open}
+The file cannot show which panel, if either, is the real recording for those hours. A mix-up in joining recordings from different voltage steps is one possible cause. These panels support how steadily the implants ran. The cell survival results were not tested.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC10636048-sheets.html}{\textcolor{ink}{anomalies.io}} first reported part of the match. The hour-by-hour count is new here. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

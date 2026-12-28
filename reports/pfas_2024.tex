@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad NATURE COMMUNICATIONS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries A stretch of an X-ray scan\\[3pt] appears twice\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+Y. Cheng et al., \textit{Electrothermal mineralization of per- and polyfluoroalkyl substances for soil remediation}, Nature Communications 15, 6117 (2024). \href{https://doi.org/10.1038/s41467-024-49809-6}{\textcolor{ink}{doi:10.1038/s41467-024-49809-6}}
+
+\head{What the comparison shows}
+Figure 3a compares X-ray scans of a PFOA and biochar mixture before and after treatment. In the source data for the scan after treatment, \textbf{the 34 readings from 5.00 to 6.65 degrees are repeated, in order, from 6.70 to 8.35 degrees.} All agree to five decimals.
+
+The repeated stretch covers angles where the scan before treatment shows PFOA. The paper says those peaks diminished after treatment.
+
+\head{How it was tested}
+Each scan has 1,701 readings. Each was compared with itself at every offset. In the scan after treatment, an offset of 34 gives 34 equal readings, and no other offset gives any. The scan before treatment has none at any offset.
+
+The other sheets were searched for repeated runs of six or more. The rest are expected: fitted curves printed twice, and temperature logs with few distinct values.
+
+\head{What remains open}
+The file cannot show which copy is the measurement, or why the stretch repeats. A copying slip and a filled gap are both possible. The original scan would settle it. The claim also rests on other evidence in the paper, including fluorine measurements, that was not tested here.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC11271446-sheets.html}{\textcolor{ink}{anomalies.io}} first reported the repeat. This is a separate check on the same file. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

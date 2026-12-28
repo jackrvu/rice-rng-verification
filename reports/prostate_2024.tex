@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad SCIENCE ADVANCES \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries Replicates a whole\\[3pt] number apart\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+S. M. Stanford et al., \textit{Targeting prostate tumor low-molecular weight tyrosine phosphatase for oxidation-sensitizing therapy}, Science Advances 10, eadg7887 (2024). \href{https://doi.org/10.1126/sciadv.adg7887}{\textcolor{ink}{doi:10.1126/sciadv.adg7887}}
+
+\head{What the comparison shows}
+Data file S8 lists cell growth under two chemotherapy drugs. In the sheet for cabazitaxel in MyC-CaP cells, \textbf{five pairs of replicate readings differ by an exact whole number}. Examples are 77.32907 and 87.32907, and 13.3662 and 14.3662. All five pairs lie between the second and third replicates.
+
+\head{How it was tested}
+Every pair of replicates was tested in all five sheets of the file. The cabazitaxel sheet has 5 in 33 pairs. The other four sheets have none in 78. By chance, a pair with four or five decimals would do this about once in 10,000 to 100,000.
+
+\head{What remains open}
+The file cannot show which of each pair is the measurement, or how the match arose. The affected sheet is one drug in one cell line. The paper reports the same effect with other drugs and cells, where this test found nothing.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC10830117-sheets.html}{\textcolor{ink}{anomalies.io}} first reported the pattern. The test of the other sheets is new here. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

@@ -1,0 +1,222 @@
+{
+ "battery": {
+  "pairs": 12,
+  "top": [
+   {
+    "pair": [
+     "S5 A",
+     "S28 A"
+    ],
+    "features": 2483,
+    "r": 0.999,
+    "scale": 0.711,
+    "overlap": 0.981
+   },
+   {
+    "pair": [
+     "S5 C",
+     "S28 A"
+    ],
+    "features": 376,
+    "r": 0.933,
+    "scale": 0.407,
+    "overlap": 0.18
+   },
+   {
+    "pair": [
+     "S5 B",
+     "S28 A"
+    ],
+    "features": 11,
+    "r": 0.941,
+    "scale": 0.071,
+    "overlap": 0.01
+   },
+   {
+    "pair": [
+     "S5 A",
+     "S28 B"
+    ],
+    "features": 5,
+    "r": 0.299,
+    "scale": 0.346,
+    "overlap": 0.235
+   },
+   {
+    "pair": [
+     "S5 A",
+     "S28 D"
+    ],
+    "features": 3,
+    "r": 0.14,
+    "scale": 2.413,
+    "overlap": 1.0
+   }
+  ]
+ },
+ "membranes": {
+  "pairs": 153,
+  "top": [
+   {
+    "pair": [
+     "(d) e-TFX 4",
+     "(e) e-TFX 5"
+    ],
+    "features": 1978,
+    "r": 0.987,
+    "scale": 0.995,
+    "overlap": 0.701
+   },
+   {
+    "pair": [
+     "(c) e-TFX 3",
+     "(n) i-TFX 2"
+    ],
+    "features": 555,
+    "r": 0.875,
+    "scale": 0.982,
+    "overlap": 0.936
+   },
+   {
+    "pair": [
+     "(m) i-TFX 1",
+     "(o) i-TFX 3"
+    ],
+    "features": 19,
+    "r": 0.396,
+    "scale": 0.999,
+    "overlap": 0.993
+   },
+   {
+    "pair": [
+     "(a) e-TFX 1",
+     "(r) i-TFX 6"
+    ],
+    "features": 17,
+    "r": 0.0,
+    "scale": 0.0,
+    "overlap": 0.0
+   },
+   {
+    "pair": [
+     "(m) i-TFX 1",
+     "(p) i-TFX 4"
+    ],
+    "features": 16,
+    "r": NaN,
+    "scale": 0.0,
+    "overlap": 1.0
+   }
+  ]
+ },
+ "plasmonic": {
+  "pairs": 144,
+  "top": [
+   {
+    "pair": [
+     "S2A cell 1 view 2",
+     "S2C cell 1 view 2"
+    ],
+    "features": 2258,
+    "r": 0.996,
+    "scale": 0.999,
+    "overlap": 0.998
+   },
+   {
+    "pair": [
+     "S2A cell 1 view 3",
+     "S2C cell 1 view 2"
+    ],
+    "features": 262,
+    "r": 0.924,
+    "scale": 0.506,
+    "overlap": 0.255
+   },
+   {
+    "pair": [
+     "S2A cell 4 view 1",
+     "S2C cell 4 view 3"
+    ],
+    "features": 24,
+    "r": 0.0,
+    "scale": 0.0,
+    "overlap": 0.0
+   },
+   {
+    "pair": [
+     "S2A cell 2 view 1",
+     "S2C cell 2 view 1"
+    ],
+    "features": 15,
+    "r": 0.0,
+    "scale": 0.0,
+    "overlap": 0.0
+   },
+   {
+    "pair": [
+     "S2A cell 3 view 1",
+     "S2C cell 4 view 3"
+    ],
+    "features": 14,
+    "r": NaN,
+    "scale": 0.0,
+    "overlap": 1.0
+   }
+  ]
+ },
+ "yttria": {
+  "pairs": 16,
+  "top": [
+   {
+    "pair": [
+     "5C radiation",
+     "5D radiation"
+    ],
+    "features": 402,
+    "r": 0.934,
+    "scale": 1.0,
+    "overlap": 0.675
+   },
+   {
+    "pair": [
+     "5C pYSM + radiation",
+     "5D control"
+    ],
+    "features": 5,
+    "r": 0.0,
+    "scale": 0.0,
+    "overlap": 0.0
+   },
+   {
+    "pair": [
+     "5C pYSM + radiation",
+     "5D radiation"
+    ],
+    "features": 5,
+    "r": NaN,
+    "scale": 0.0,
+    "overlap": 1.0
+   },
+   {
+    "pair": [
+     "5C pYSM",
+     "5D radiation"
+    ],
+    "features": 3,
+    "r": 0.003,
+    "scale": 0.349,
+    "overlap": 0.118
+   },
+   {
+    "pair": [
+     "5C control",
+     "5D pYSM"
+    ],
+    "features": 3,
+    "r": -0.006,
+    "scale": 1.384,
+    "overlap": 0.748
+   }
+  ]
+ }
+}

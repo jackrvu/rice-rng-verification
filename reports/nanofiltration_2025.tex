@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad NATURE COMMUNICATIONS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries One set of element values\\[3pt] in three tables\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+G. Zhao et al., \textit{Doctor-blading-assisted interfacial polymerization for green and scalable polyamide membrane fabrication}, Nature Communications 16, 10481 (2025). \href{https://doi.org/10.1038/s41467-025-65493-6}{\textcolor{ink}{doi:10.1038/s41467-025-65493-6}}
+
+\head{What the comparison shows}
+Supplementary Tables S2 to S4 give the carbon, nitrogen and oxygen content of membranes made at different blade speeds, reaction times and gaps. \textbf{The first three rows are the same in all three tables}: 71.55, 11.47 and 16.13; then 70.27, 12.17 and 16.75; then 69.4, 12.92 and 17.08.
+
+\textbf{The spectra behind them are not the same.} Between the membranes in matching rows, at most 15 of 1,206 readings agree. The O/N column differs between the tables too.
+
+\head{How it was tested}
+The spectra in the source data for Figure S16 were compared point by point. As a control, the membrane made at 20~mm/s, 180~s and 250~$\mu$m appears in all three sets, and its spectrum is identical in each, as it should be. The tables, though, give that one membrane 69.46, 13.05 and 17.05 twice and 69.4, 12.92 and 17.08 once.
+
+\head{What remains open}
+The simplest reading is that rows were copied between tables and not updated. The O/N ratios do not follow from the printed oxygen and nitrogen either: 16.13 over 11.47 is 1.41, not 1.79. They may come from other scans. The paper uses O/N to judge how tightly the membranes are linked, so the correct inputs matter. Filtration results were not checked.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC12647255-pdftables.html}{\textcolor{ink}{anomalies.io}} first reported two of the matching tables. The third table and the spectra are new here. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

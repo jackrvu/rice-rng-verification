@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad COMMUNICATIONS BIOLOGY \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries Decimal endings shared\\[3pt] across different proteins\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+V. H. Malojirao et al., \textit{Hemin-induced transient senescence via DNA damage response}, Communications Biology 8, 622 (2025). \href{https://doi.org/10.1038/s42003-025-07983-3}{\textcolor{ink}{doi:10.1038/s42003-025-07983-3}}
+
+\head{What the comparison shows}
+\textbf{Values for different proteins and experiments end in the same digits.} The source data for Figures 4, 7, 9 and Supplementary Figure 7 list band strengths from western blots. The ending \mbox{\ldots 15689} appears in 13 different values, among them 1.215689, 5.515689 and 9.515689. The ending \mbox{\ldots 08321} appears in nine. They cover different proteins, treatments and cell types.
+
+\textbf{Cell survival in two experiments differs by whole numbers.} Figure 7 changes a gene. Supplementary Figure 7b adds nanoparticles. Of 16 paired readings, two are equal and 13 differ by an exact whole number, such as 66.46193 and 96.46193.
+
+In Figure 1c, the untreated values for three different proteins are also largely the same.
+
+\head{How it was tested}
+The file has 265 different values with at least five decimals. If endings were random, about 0.3 would repeat an ending already seen. The most in 2,000 simulations was 3. The file has 60. The pattern sits in particular figures: 55 of 65 such values in Figure 7 share an ending, and 21 of 27 in Supplementary Figure 7, but none of 97 in Figures 1 and 3.
+
+\head{What remains open}
+Independent measurements should not share endings this way. The file cannot show who produced the values, how or why, and it does not show that the paper's findings are wrong. The blots themselves were not remeasured. The original band measurements would settle it.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC12006456-sheets.html}{\textcolor{ink}{anomalies.io}} first reported the cell survival values. The pattern across the blot values is new here. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

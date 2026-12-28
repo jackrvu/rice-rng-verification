@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad NATURE COMMUNICATIONS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries Replicates that equal\\[3pt] the average of the others\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+W.-H. Guo et al., \textit{Enhancing intracellular accumulation and target engagement of PROTACs with reversible covalent chemistry}, Nature Communications 11, 4268 (2020). \href{https://doi.org/10.1038/s41467-020-17997-6}{\textcolor{ink}{doi:10.1038/s41467-020-17997-6}}
+
+\head{What the comparison shows}
+Figure 3h gives three readings for each drug and dose. \textbf{In 7 of 23 sets, one reading equals the average of the other two}, to the last digit. An example is 38.46995, 38.00913 and 38.23954. An eighth set does the same with two decimals.
+
+A third measurement would rarely land exactly on the average of the first two.
+
+\head{How it was tested}
+A reading counted when it had at least three decimals and matched the average to its last digit. The same test on every other sheet in the file finds 2 in 1,671 sets of neighbouring values.
+
+\head{What remains open}
+One explanation is that missing or rejected readings were filled in with the average. If so, those sets hold two measurements, not three, and their spread is understated. The article does not say this was done, as far as I could find. The panel is one of several that support the paper's claims, and the others were not questioned by this test.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC7450057-sheets.html}{\textcolor{ink}{anomalies.io}} first reported the pattern. The control on the other sheets is new here. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad SCIENCE ADVANCES \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries One tumour section,\\[3pt] two stains\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+O. Sahin et al., \textit{Systemic antitumor immune response of doped yttria nanoscintillators under low-dose x-ray irradiation}, Science Advances 11, eadr4008 (2025). \href{https://doi.org/10.1126/sciadv.adr4008}{\textcolor{ink}{doi:10.1126/sciadv.adr4008}}
+
+\head{What the comparison shows}
+Figure 5 panels C and D each show four tumour sections. \textbf{The ``Radiation'' picture is the same tissue in both.} The copy in D is paler and slightly shifted. The other three pictures differ between the panels.
+
+\head{How it was tested}
+All 16 pairs across the two panels were aligned by matching features. The two radiation pictures share 402 features, with a correlation of 0.93. No other pair shares more than 5.
+
+\head{What remains open}
+The figure legend gives the same stain for both panels, so it is unclear what D was meant to show. If the panels show different stains, one radiation picture is misplaced. If they show the same stain, the picture was used twice. The radiation-only group is a comparison group. Tumour growth was not tested here.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC11939067-images.html}{\textcolor{ink}{anomalies.io}} first reported the overlap. This is a separate comparison with its own controls. Run \texttt{verify\_images.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

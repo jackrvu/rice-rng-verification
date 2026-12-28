@@ -1,0 +1,380 @@
+{
+ "sha256": {
+  "41467_2024_49809_MOESM5_ESM.xlsx": "da668fbb28a505cd3527fa9c40c4ec4846de6b1ad1c4ddcbafdccbc481342852",
+  "42003_2025_7983_MOESM3_ESM.xlsx": "1ac3d5feba81c8a8af1254091209cd363312adb63db0802eceef78f3ed20e8a3",
+  "41467_2025_56591_MOESM6_ESM.xlsx": "e20c05c7095e2e8163cbbc1c04b5d83dc96ce3ec6004fff6e36fbc720251046e",
+  "41467_2025_56591_MOESM4_ESM.xlsx": "5e1f50fa6e1f12ce8c203bdeb314526b35cf1b0b116a2bc590ada3e13a52dae0",
+  "41467_2023_42697_MOESM4_ESM.xlsx": "97da8069867c315f43fb23824dccd4748a203e5529969113c45ae3758b4f6255",
+  "41467_2020_17997_MOESM9_ESM.xlsx": "da3a9689c92f59ba481a1605c153f64ce4713f989f6708cab0793644e3f8d7c7",
+  "adg7887_Data_S8.xlsx": "d0ae362b66966f1391532812c3ff361ae83198c740f8f629dbaacba92d2e85ad",
+  "41467_2025_65493_MOESM3_ESM.xlsx": "a521e778589494ab69682f0d4ad39f849ea8531b7b950edb70ed5f7b0345e1f0",
+  "41467_2025_65493_MOESM1_ESM.pdf": "cae29f56f8c2898556ff76f001ff0f2a1c37066ed6460c006cdc7a722dcb7ca4"
+ },
+ "pfas": {
+  "Before REM": {
+   "points": 1701,
+   "best_shift": 1,
+   "equal": 0,
+   "next_best": 0,
+   "first": 0
+  },
+  "After REM": {
+   "points": 1701,
+   "best_shift": 34,
+   "equal": 34,
+   "next_best": 0,
+   "first": 0
+  }
+ },
+ "hemin": {
+  "distinct_values_with_5_decimals": 265,
+  "values_sharing_an_ending": 87,
+  "extra_matches": 60,
+  "extra_matches_by_chance": {
+   "mean": 0.341,
+   "largest_of_2000": 3
+  },
+  "largest_groups": {
+   "15689": {
+    "values": [
+     0.659515689,
+     1.215689,
+     1.315689,
+     1.3515689,
+     1.515689,
+     2.215689,
+     3.515689,
+     3.9515689,
+     4.1515689,
+     4.6515689,
+     5.515689,
+     9.515689,
+     13.6515689
+    ],
+    "cells": [
+     "Figure 4!N10",
+     "Figure 4!N8",
+     "Figure 4!O9",
+     "Figure 4!U7",
+     "Figure 4!U9",
+     "Figure 7!B10",
+     "Figure 7!B19",
+     "Figure 7!B29",
+     "Figure 7!F10",
+     "Figure 7!F19",
+     "Figure 7!F29",
+     "Figure 7!J10",
+     "Figure 7!J19",
+     "Figure 7!J29",
+     "Figure 7!N10",
+     "Figure 9!B27",
+     "Figure 9!F27",
+     "Supplementary figure 7!B28",
+     "Supplementary figure 7!F28"
+    ]
+   },
+   "08321": {
+    "values": [
+     0.808321,
+     1.308321,
+     1.508321,
+     1.908321,
+     2.308321,
+     4.108321,
+     4.608321,
+     4.808321,
+     8.808321
+    ],
+    "cells": [
+     "Figure 4!H6",
+     "Figure 4!N6",
+     "Figure 7!B17",
+     "Figure 7!B8",
+     "Figure 7!F17",
+     "Figure 7!F27",
+     "Figure 7!F8",
+     "Figure 7!J17",
+     "Figure 7!J8",
+     "Figure 7!N8",
+     "Figure 9!B25",
+     "Supplementary figure 7!B26"
+    ]
+   },
+   "94851": {
+    "values": [
+     0.994851,
+     1.094851,
+     1.294851,
+     1.394851,
+     4.1294851,
+     4.394851,
+     4.694851,
+     5.394851
+    ],
+    "cells": [
+     "Figure 7!C16",
+     "Figure 7!C26",
+     "Figure 7!C7",
+     "Figure 7!G16",
+     "Figure 7!G7",
+     "Figure 7!K16",
+     "Figure 7!K7",
+     "Figure 7!O7",
+     "Supplementary figure 7!G25",
+     "Supplementary figure 7!G26"
+    ]
+   },
+   "98913": {
+    "values": [
+     0.98913,
+     1.98913,
+     3.4398913,
+     3.698913,
+     4.798913,
+     5.98913
+    ],
+    "cells": [
+     "Figure 7!B16",
+     "Figure 7!B26",
+     "Figure 7!B7",
+     "Figure 7!F16",
+     "Figure 7!F7",
+     "Figure 7!J7",
+     "Figure 7!N7",
+     "Supplementary figure 7!F25",
+     "Supplementary figure 7!F26"
+    ]
+   },
+   "87561": {
+    "values": [
+     1.87561,
+     3.87561,
+     8.87561,
+     10.87561
+    ],
+    "cells": [
+     "Figure 4!N7",
+     "Figure 7!B9",
+     "Figure 9!B26",
+     "Supplementary figure 7!B27"
+    ]
+   },
+   "86732": {
+    "values": [
+     0.86732,
+     3.86732,
+     6.86732
+    ],
+    "cells": [
+     "Figure 4!O6",
+     "Figure 9!C25",
+     "Supplementary figure 7!C26"
+    ]
+   }
+  },
+  "viability": {
+   "pairs": 16,
+   "equal": 2,
+   "differ_by_whole_number": 13
+  },
+  "fig1c_dmso_replicates_equal_across_53BP1_ATM_NFkB": [
+   4,
+   5
+  ]
+ },
+ "etv": {
+  "genes": 3228,
+  "fig3C_equals_fig3B": [
+   3226,
+   3228
+  ],
+  "fig3A_equals_fig3B": [
+   0,
+   216
+  ],
+  "fig3C_equals_table_tKOvsKO": [
+   0,
+   868
+  ],
+  "fig3C_equals_table_tKOvsWT": [
+   3225,
+   3226
+  ],
+  "repeated_8_column_blocks": {
+   "confluency": {
+    "WT": 0,
+    "WT ": 0,
+    "KO": 8,
+    "tKO": 8
+   },
+   "cell number": {
+    "WT": 0,
+    "WT ": 0,
+    "KO": 8,
+    "tKO": 8
+   },
+   "cell spreading": {
+    "WT": 0,
+    "WT ": 0,
+    "KO": 8,
+    "tKO": 8
+   }
+  }
+ },
+ "oxygen": {
+  "b/c": {
+   "hours": 241,
+   "hours_repeated": 118,
+   "values_equal": 944,
+   "of": 944,
+   "shifts": {
+    "0": 29,
+    "47": 76,
+    "13": 9,
+    "15": 1,
+    "103": 3
+   }
+  },
+  "b/d": {
+   "hours": 241,
+   "hours_repeated": 0,
+   "values_equal": 0,
+   "of": 0,
+   "shifts": {}
+  },
+  "c/d": {
+   "hours": 241,
+   "hours_repeated": 0,
+   "values_equal": 0,
+   "of": 0,
+   "shifts": {}
+  }
+ },
+ "protac": {
+  "triplets": 23,
+  "one_is_the_average": 7,
+  "control_other_sheets": {
+   "triplets": 1671,
+   "hits": 2
+  }
+ },
+ "prostate": {
+  "A MyC-CaP ROS level": {
+   "replicate_pairs": 15,
+   "differ_by_whole_number": 0
+  },
+  "B MyC-CaP DTX growth": {
+   "replicate_pairs": 31,
+   "differ_by_whole_number": 0
+  },
+  "C MyC-CaP CBZ growth": {
+   "replicate_pairs": 33,
+   "differ_by_whole_number": 5
+  },
+  "D C4-2B DTX growth": {
+   "replicate_pairs": 8,
+   "differ_by_whole_number": 0
+  },
+  "E C4-2B CBZ growth": {
+   "replicate_pairs": 24,
+   "differ_by_whole_number": 0
+  }
+ },
+ "blade": {
+  "spectra_equal_points": {
+   "2 mm/s / 30 s": "14 of 1206",
+   "2 mm/s / 100 μm": "4 of 1206",
+   "5 mm/s / 60 s": "11 of 1206",
+   "5 mm/s / 200 μm": "13 of 1206",
+   "10 mm/s / 120 s": "15 of 1206",
+   "20 mm/s / 180 s": "1361 of 1361",
+   "20 mm/s / 250 μm": "1361 of 1361"
+  },
+  "tables": {
+   "2 mm/s": {
+    "C": 71.55,
+    "N": 11.47,
+    "O": 16.13,
+    "O_over_N_printed": 1.79,
+    "O_over_N_from_printed_O_and_N": 1.41
+   },
+   "5 mm/s": {
+    "C": 70.27,
+    "N": 12.17,
+    "O": 16.75,
+    "O_over_N_printed": 1.68,
+    "O_over_N_from_printed_O_and_N": 1.38
+   },
+   "10 mm/s": {
+    "C": 69.4,
+    "N": 12.92,
+    "O": 17.08,
+    "O_over_N_printed": 1.53,
+    "O_over_N_from_printed_O_and_N": 1.32
+   },
+   "20 mm/s": {
+    "C": 69.46,
+    "N": 13.05,
+    "O": 17.05,
+    "O_over_N_printed": 1.34,
+    "O_over_N_from_printed_O_and_N": 1.31
+   },
+   "30 s": {
+    "C": 71.55,
+    "N": 11.47,
+    "O": 16.13,
+    "O_over_N_printed": 1.86,
+    "O_over_N_from_printed_O_and_N": 1.41
+   },
+   "60 s": {
+    "C": 70.27,
+    "N": 12.17,
+    "O": 16.75,
+    "O_over_N_printed": 1.63,
+    "O_over_N_from_printed_O_and_N": 1.38
+   },
+   "120 s": {
+    "C": 69.4,
+    "N": 12.92,
+    "O": 17.08,
+    "O_over_N_printed": 1.56,
+    "O_over_N_from_printed_O_and_N": 1.32
+   },
+   "180 s": {
+    "C": 69.46,
+    "N": 13.05,
+    "O": 17.05,
+    "O_over_N_printed": 1.34,
+    "O_over_N_from_printed_O_and_N": 1.31
+   },
+   "100 μm": {
+    "C": 71.55,
+    "N": 11.47,
+    "O": 16.13,
+    "O_over_N_printed": 1.78,
+    "O_over_N_from_printed_O_and_N": 1.41
+   },
+   "200 μm": {
+    "C": 70.27,
+    "N": 12.17,
+    "O": 16.75,
+    "O_over_N_printed": 1.59,
+    "O_over_N_from_printed_O_and_N": 1.38
+   },
+   "250 μm": {
+    "C": 69.4,
+    "N": 12.92,
+    "O": 17.08,
+    "O_over_N_printed": 1.34,
+    "O_over_N_from_printed_O_and_N": 1.32
+   },
+   "300 μm": {
+    "C": 68.26,
+    "N": 13.74,
+    "O": 18.0,
+    "O_over_N_printed": 1.31,
+    "O_over_N_from_printed_O_and_N": 1.31
+   }
+  }
+ }
+}

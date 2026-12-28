@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad NATURE COMMUNICATIONS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries One comparison filed\\[3pt] under two names\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+N. M. Zioj\l{}a et al., \textit{ETVs dictate hPSC differentiation by tuning biophysical properties}, Nature Communications 16, 1999 (2025). \href{https://doi.org/10.1038/s41467-025-56591-6}{\textcolor{ink}{doi:10.1038/s41467-025-56591-6}}
+
+\head{What the comparison shows}
+\textbf{Figure 3C source data.} The sheet is labelled as triple knockout against single knockout. It holds the triple knockout against normal cells instead. 3,226 of its 3,228 genes carry the values in the Figure 3B sheet. None of the 868 genes that also appear in the paper's own table for the labelled comparison match it.
+
+The published plot in Figure 3C has different axes and labelled values. It seems to show the right comparison. \textbf{This looks like a wrong sheet in the source file, not a wrong figure.}
+
+\textbf{Figure 2B--D source data.} In both knockout groups, a block of eight columns is printed twice, in all three panels. Normal cells have no such repeat. The number of separate measurements is therefore smaller than the sheet suggests.
+
+\head{How it was tested}
+Fold changes were compared gene by gene, to three decimals, between the source sheets and Supplementary Data 1. Growth columns were compared across all 12 time points. As a control, Figure 3A shares no values with Figure 3B across 216 common genes.
+
+\head{What remains open}
+The file does not say whether the repeated columns were counted twice in the published averages. If they were, the error bars and tests for the knockout groups would be too narrow.
+
+\head{Sources and scope}
+\href{https://audit.science/finding/6259}{\textcolor{ink}{audit.science}} first reported the repeated columns. The Figure 3C mismatch is new here. Run \texttt{verify\_sheets.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}

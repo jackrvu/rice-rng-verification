@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{graphicx,booktabs,xcolor,mathptmx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{173D5D}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.10}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topline}[1]{{\small\sffamily\color{ink}SOURCE CHECK \quad / \quad NANOSCALE RESEARCH LETTERS \hfill 27 DECEMBER 2026 \quad / \quad #1}\par\hrule\medskip}
+\setlength{\emergencystretch}{3em}
+\begin{document}\topline{1 of 1}
+{\huge\bfseries One cell view,\\[3pt] two doses\par}
+\textbf{Analysis by Jack Vu}, Rice University
+
+A. L. Chen et al., \textit{Changes in optical properties of plasmonic nanoparticles in cellular environments are modulated by nanoparticle PEGylation and serum conditions}, Nanoscale Research Letters 11, 303 (2016). \href{https://doi.org/10.1186/s11671-016-1524-4}{\textcolor{ink}{doi:10.1186/s11671-016-1524-4}}
+
+\head{What the comparison shows}
+Supplementary Figure S2 shows cells given gold particles. Part A is a low dose for 10 hours. Part C is a higher dose for 24 hours. \textbf{The middle picture of cell 1 is the same in both.}
+
+It seems to belong to part A. The close-up beside it in A shows the same area. The close-up beside it in C does not.
+
+\head{How it was tested}
+All 144 pairs across parts A and C were aligned by matching features. The two middle pictures share 2,258 features, with a correlation of 1.00. The close-up in A shares 262 with the copy in C. No other pair shares more than 24, and those did not align.
+
+\head{What remains open}
+A slip in laying out the supplement would explain it. The part C row still has one correct overview and close-up. The paper's measurements of particle colour do not depend on this picture.
+
+\head{Sources and scope}
+\href{https://anomalies.io/cards/PMC4912538-images.html}{\textcolor{ink}{anomalies.io}} first reported the shared picture. This is a separate comparison with its own controls. Run \texttt{verify\_images.py}.
+
+
+\vfill
+{\small\color{ink}\textbf{Author contact.} The authors have not yet been contacted about this check. The checks were run with an AI assistant and await a hand rerun.\par
+\href{https://github.com/jackrvu/rice-rng-verification}{\textbf{Code and results}\quad github.com/jackrvu/rice-rng-verification}}
+\end{document}
